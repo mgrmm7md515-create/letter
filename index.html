@@ -1,0 +1,3089 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>✦ رسالة من القلب إليكِ</title>
+
+  <!-- خطوط عربية أنيقة للقراءة والرسائل الهادئة -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- مكتبة Tailwind CSS للتصميم المتجاوب -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- إعدادات الألوان والخطوط والظلال الهادئة -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              50: '#FDFBF7',
+              100: '#FAF5EC',
+              200: '#F2E8D8',
+              300: '#E5D5BE',
+            },
+            roseSoft: {
+              50: '#FFF9FA',
+              100: '#FCEEF1',
+              200: '#F5D6DD',
+              400: '#D48C9C',
+              600: '#AC6273',
+            },
+            goldMuted: {
+              200: '#E6D5B0',
+              400: '#C5A467',
+              600: '#9B7B42',
+            },
+            ink: {
+              800: '#332529',
+              600: '#665056',
+              400: '#967E85',
+            },
+          },
+          fontFamily: {
+            display: ['Amiri', 'Georgia', 'serif'],
+            poetic: ['Amiri', 'Aref Ruqaa', 'Georgia', 'serif'],
+            sans: ['Tajawal', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            serene: '0 24px 60px -16px rgba(0, 0, 0, 0.55), 0 0 36px -6px rgba(212, 140, 156, 0.16)',
+            card: '0 28px 68px -18px rgba(0, 0, 0, 0.65)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* متغيرات الثيم الليلي الدافئ بلمسة وردية هادئة كافتراضي (مطابق لأجواء الصورة) */
+    :root,
+    body[data-theme="midnight-rose"] {
+      --bg-page: #130E10;
+      --bg-page-gradient: radial-gradient(circle at 50% 22%, #24161B 0%, #160F12 52%, #0F0A0C 100%);
+      --bg-card: #181114;
+      --bg-surface: #21171B;
+      --bg-surface-alt: #2D1E24;
+      --border-soft: #3D2830;
+      --accent-primary: #E2A2B2;
+      --accent-primary-deep: #F0BAC7;
+      --accent-secondary: #D48C9C;
+      --accent-secondary-deep: #E59EB0;
+      --accent-secondary-bg: #2A1B21;
+      --text-main: #F3E6E9;
+      --text-muted: #CBB3B9;
+      --text-subtle: #967D84;
+      --petal-opacity: 0.52;
+      --anim-duration-scale: 1;
+    }
+
+    body[data-theme="rose-blush"] {
+      --bg-page: #FDF6F8;
+      --bg-page-gradient: radial-gradient(circle at 18% 15%, #FDECEF 0%, #FDF6F8 46%, #FBF0F3 100%);
+      --bg-card: #FFFDFE;
+      --bg-surface: #FCEFF2;
+      --bg-surface-alt: #F6DFE5;
+      --border-soft: #EBCAD3;
+      --accent-primary: #D48C9C;
+      --accent-primary-deep: #A95F71;
+      --accent-secondary: #C87B8E;
+      --accent-secondary-deep: #9E5265;
+      --accent-secondary-bg: #FBE9EE;
+      --text-main: #352429;
+      --text-muted: #685057;
+      --text-subtle: #967C84;
+      --petal-opacity: 0.64;
+      --anim-duration-scale: 1;
+    }
+
+    body[data-theme="petal-silk"] {
+      --bg-page: #FCF4F7;
+      --bg-page-gradient: radial-gradient(circle at 80% 18%, #F9E5EC 0%, #FCF4F7 52%, #F8EBF0 100%);
+      --bg-card: #FFFCFD;
+      --bg-surface: #F9E8EE;
+      --bg-surface-alt: #F1D5DF;
+      --border-soft: #E4BDCA;
+      --accent-primary: #C97E95;
+      --accent-primary-deep: #9D536B;
+      --accent-secondary: #B96D86;
+      --accent-secondary-deep: #8E465E;
+      --accent-secondary-bg: #F8E3EB;
+      --text-main: #332228;
+      --text-muted: #644C54;
+      --text-subtle: #917680;
+    }
+
+    body[data-theme="cream-gold"] {
+      --bg-page: #FDFBF7;
+      --bg-page-gradient: radial-gradient(circle at 50% 15%, #FAF3E6 0%, #FDFBF7 60%, #F8F1E5 100%);
+      --bg-card: #FDFBF7;
+      --bg-surface: #FAF5EC;
+      --bg-surface-alt: #F2E8D8;
+      --border-soft: #E5D5BE;
+      --accent-primary: #C5A467;
+      --accent-primary-deep: #9B7B42;
+      --accent-secondary: #C98A8A;
+      --accent-secondary-deep: #A66363;
+      --accent-secondary-bg: #F9ECEC;
+      --text-main: #2E2926;
+      --text-muted: #5C534D;
+      --text-subtle: #8A7F78;
+    }
+
+    /* مستويات الحركة الناعمة */
+    body[data-motion="calm"] {
+      --petal-opacity: 0.38;
+      --anim-duration-scale: 1.45;
+    }
+
+    body[data-motion="none"] {
+      --petal-opacity: 0;
+      --anim-duration-scale: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :root,
+      body,
+      body[data-motion="gentle"],
+      body[data-motion="calm"] {
+        --petal-opacity: 0 !important;
+        --anim-duration-scale: 0 !important;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Tajawal', system-ui, sans-serif;
+      background-color: var(--bg-page);
+      background-image: var(--bg-page-gradient);
+      color: var(--text-main);
+      overflow-x: hidden;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    .font-serif-display {
+      font-family: 'Amiri', Georgia, serif;
+    }
+
+    .font-poetic-lines {
+      font-family: 'Amiri', 'Aref Ruqaa', Georgia, serif;
+      letter-spacing: 0.01em;
+    }
+
+    .themed-card {
+      background-color: var(--bg-card);
+      border-color: var(--border-soft);
+      color: var(--text-main);
+      transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+    }
+
+    .themed-surface {
+      background-color: var(--bg-surface);
+      border-color: var(--border-soft);
+      color: var(--text-main);
+      transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+    }
+
+    .themed-surface-alt:hover {
+      background-color: var(--bg-surface-alt);
+    }
+
+    .themed-muted {
+      color: var(--text-muted);
+    }
+
+    .themed-subtle {
+      color: var(--text-subtle);
+    }
+
+    .themed-accent {
+      color: var(--accent-primary-deep);
+    }
+
+    .themed-rose {
+      color: var(--accent-secondary-deep);
+    }
+
+    /* هالة وردية ناعمة في الخلفية */
+    .soft-rose-glow {
+      position: fixed;
+      pointer-events: none;
+      border-radius: 9999px;
+      filter: blur(85px);
+      opacity: 0.34;
+      z-index: 0;
+    }
+
+    /* حركة طفو ناعمة للعناصر المحيطية وحروف d و m فوق الرسالة */
+    @keyframes floatPetal {
+      0% {
+        transform: translate3d(0, 105vh, 0) rotate(0deg);
+        opacity: 0;
+      }
+      14% {
+        opacity: var(--petal-opacity);
+      }
+      50% {
+        transform: translate3d(18px, 48vh, 0) rotate(10deg);
+        opacity: calc(var(--petal-opacity) * 0.9);
+      }
+      86% {
+        opacity: var(--petal-opacity);
+      }
+      100% {
+        transform: translate3d(-14px, -12vh, 0) rotate(-8deg);
+        opacity: 0;
+      }
+    }
+
+    .ambient-petal {
+      position: fixed;
+      top: 0;
+      pointer-events: none;
+      z-index: 30;
+      will-change: transform, opacity;
+      animation-name: floatPetal;
+      animation-timing-function: ease-in-out;
+      animation-iteration-count: infinite;
+      text-shadow: 0 2px 12px rgba(226, 162, 178, 0.25);
+    }
+
+    body[data-motion="none"] .ambient-petal {
+      display: none !important;
+    }
+
+    /* ظهور هادئ للرسالة عند فتح الظرف */
+    @keyframes letterReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(18px) scale(0.988);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .letter-reveal {
+      animation: letterReveal calc(0.8s * var(--anim-duration-scale)) cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    body[data-motion="none"] .letter-reveal {
+      animation: none;
+      opacity: 1;
+      transform: none;
+    }
+
+    /* حركة غطاء الظرف والختم الشمعي */
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform calc(0.72s * var(--anim-duration-scale)) cubic-bezier(0.22, 1, 0.36, 1),
+                  opacity calc(0.42s * var(--anim-duration-scale)) ease;
+    }
+
+    .wax-seal {
+      transition: transform calc(0.4s * var(--anim-duration-scale)) ease,
+                  opacity calc(0.35s * var(--anim-duration-scale)) ease;
+    }
+
+    .envelope-container.is-opening .envelope-flap {
+      transform: rotateX(175deg);
+      opacity: 0.32;
+    }
+
+    .envelope-container.is-opening .wax-seal {
+      transform: translate(-50%, -50%) scale(0.8);
+      opacity: 0;
+    }
+
+    /* نبض ناعم لمؤشر الصوت أثناء التشغيل */
+    @keyframes eqPulse {
+      0%, 100% {
+        transform: scaleY(0.45);
+      }
+      50% {
+        transform: scaleY(1);
+      }
+    }
+
+    .eq-bar {
+      display: inline-block;
+      width: 2.5px;
+      height: 12px;
+      border-radius: 9999px;
+      background-color: var(--accent-secondary-deep);
+      transform-origin: bottom;
+    }
+
+    .is-playing .eq-bar-1 {
+      animation: eqPulse 0.9s ease-in-out infinite;
+    }
+    .is-playing .eq-bar-2 {
+      animation: eqPulse 0.7s ease-in-out 0.2s infinite;
+    }
+    .is-playing .eq-bar-3 {
+      animation: eqPulse 0.85s ease-in-out 0.35s infinite;
+    }
+
+    /* إشعار عائم بسيط */
+    @keyframes toastFade {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 10px);
+      }
+      15%, 85% {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(-50%, -6px);
+      }
+    }
+
+    .toast-active {
+      animation: toastFade 2.5s ease forwards;
+    }
+
+    /* تمييز خفيف عند النقر المباشر للتعديل في وضع التعديل المباشر */
+    body.inline-edit-active .editable-target {
+      outline: 1px dashed color-mix(in srgb, var(--accent-primary-deep) 55%, transparent);
+      outline-offset: 6px;
+      border-radius: 12px;
+      cursor: text;
+      transition: background-color 0.2s ease, outline-color 0.2s ease;
+    }
+
+    body.inline-edit-active .editable-target:hover {
+      background-color: color-mix(in srgb, var(--accent-secondary-bg) 75%, transparent);
+      outline-color: var(--accent-secondary-deep);
+    }
+
+    .choice-selected {
+      background-color: var(--accent-secondary-bg);
+      border-color: var(--accent-primary) !important;
+      color: var(--text-main);
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body data-theme="midnight-rose" data-motion="gentle" class="min-h-screen flex flex-col selection:bg-roseSoft-200 selection:text-ink-800">
+
+  <!-- هالات ضوئية وردية ناعمة في الخلفية -->
+  <div aria-hidden="true" class="soft-rose-glow w-72 h-72 -top-16 -right-16" style="background-color: var(--bg-surface-alt);"></div>
+  <div aria-hidden="true" class="soft-rose-glow w-80 h-80 bottom-4 -left-20" style="background-color: var(--accent-secondary-bg);"></div>
+
+  <!-- عنصر الصوت المخفي لتشغيل MP3 تلقائياً بعد شاشة التنويه -->
+  <audio id="letter-audio-element" preload="auto" playsinline></audio>
+
+  <!-- طبقة عناصر محيطية هادئة -->
+  <div id="ambient-layer" aria-hidden="true"></div>
+
+  <!-- شريط علوي للتحكم السريع بين المعاينة والتعديل الفوري -->
+  <header id="top-studio-header" class="no-print relative z-20 w-full max-w-4xl mx-auto px-4 sm:px-6 pt-4 pb-2 flex flex-wrap items-center justify-between gap-2">
+    <div class="flex items-center gap-2 themed-muted text-xs sm:text-sm">
+      <span class="inline-block w-2 h-2 rounded-full" style="background-color: var(--accent-primary);"></span>
+      <span id="mode-indicator-label" class="font-medium">وضع المعاينة</span>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2">
+      <!-- تبديل سريع بين وضع المعاينة ووضع التعديل الفوري -->
+      <button
+        id="toggle-mode-btn"
+        type="button"
+        onclick="toggleEditMode()"
+        class="studio-only inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full themed-surface themed-surface-alt border text-xs sm:text-sm font-medium shadow-xs transition cursor-pointer"
+        aria-pressed="false"
+      >
+        <svg class="w-4 h-4 themed-rose" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+        </svg>
+        <span id="toggle-mode-text">تعديل فوري</span>
+      </button>
+
+      <!-- فتح لوحة التخصيص الكاملة -->
+      <button
+        id="open-drawer-btn"
+        type="button"
+        onclick="openEditorDrawer()"
+        class="studio-only inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full themed-card themed-surface-alt border text-xs sm:text-sm font-medium shadow-xs transition cursor-pointer"
+      >
+        <svg class="w-4 h-4 themed-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+        </svg>
+        <span>لوحة التخصيص</span>
+      </button>
+
+      <!-- إغلاق الظرف والعودة لواجهة الظرف -->
+      <button
+        id="reclose-envelope-btn"
+        type="button"
+        onclick="closeEnvelope()"
+        class="hidden items-center gap-1.5 px-3 py-2 rounded-full themed-card themed-surface-alt border themed-muted text-xs sm:text-sm transition cursor-pointer"
+        title="إغلاق الظرف"
+      >
+        <svg class="w-4 h-4 themed-rose" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+        </svg>
+        <span class="hidden sm:inline">إغلاق الظرف</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- شريط إرشادي يظهر عند تفعيل وضع التعديل المباشر على الرسالة -->
+  <div id="inline-edit-banner" class="studio-only no-print hidden relative z-20 w-full max-w-2xl mx-auto px-4 sm:px-6 mt-2">
+    <div class="themed-surface border rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 themed-muted">
+        <span class="themed-rose font-bold">✿</span>
+        <span>انقر مباشرة على العنوان أو أي فقرة أو التوقيع لتعديلها فوراً</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="addParagraphAndFocus()"
+          class="px-2.5 py-1 rounded-lg themed-card border text-xs font-medium transition cursor-pointer"
+        >
+          + فقرة جديدة
+        </button>
+        <button
+          type="button"
+          onclick="setEditMode(false)"
+          class="px-2.5 py-1 rounded-lg text-xs font-medium themed-accent hover:underline cursor-pointer"
+        >
+          إنهاء التعديل
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="relative z-10 flex-1 flex flex-col items-center justify-center px-4 sm:px-6 py-6 sm:py-10">
+
+    <!-- 1) مرحلة الظرف التفاعلي المغلق -->
+    <section
+      id="envelope-stage"
+      class="w-full max-w-xl mx-auto flex flex-col items-center text-center"
+    >
+      <p class="text-xs sm:text-sm themed-rose tracking-wide mb-2">
+        ✿ رسالة خاصة بانتظاركِ ✿
+      </p>
+
+      <h1 id="envelope-preview-subject" class="font-serif-display text-2xl sm:text-4xl font-bold mb-6 leading-snug">
+        رسالة من القلب إليكِ
+      </h1>
+
+      <!-- الظرف التفاعلي -->
+      <div
+        id="envelope-box"
+        role="button"
+        tabindex="0"
+        aria-label="افتح الظرف لقراءة الرسالة"
+        onclick="openEnvelope()"
+        onkeydown="handleEnvelopeKey(event)"
+        class="envelope-container group relative w-full max-w-[430px] aspect-[16/10.5] rounded-3xl themed-surface border shadow-card cursor-pointer select-none overflow-hidden transition-transform duration-300 hover:-translate-y-1 focus:outline-none focus:ring-2"
+        style="border-color: var(--accent-primary); --tw-ring-color: var(--accent-primary);"
+      >
+        <!-- تفاصيل الظرف الهندسية الهادئة -->
+        <svg class="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 400 260" preserveAspectRatio="none">
+          <polygon points="0,260 198,125 0,45" fill="currentColor" opacity="0.05" />
+          <polygon points="400,260 202,125 400,45" fill="currentColor" opacity="0.07" />
+          <polygon points="0,260 200,118 400,260" fill="currentColor" opacity="0.03" />
+          <rect x="10" y="10" width="380" height="240" rx="18" fill="none" stroke="currentColor" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3" />
+        </svg>
+
+        <!-- بطاقة اسم المستلم داخل الظرف -->
+        <div class="relative z-10 h-full flex flex-col items-center justify-end pb-6 sm:pb-8 px-4">
+          <span class="text-[11px] sm:text-xs themed-subtle mb-1">إلى</span>
+          <span id="envelope-recipient-label" class="font-serif-display text-lg sm:text-2xl font-bold">
+            أجمل ما في أيامي
+          </span>
+        </div>
+
+        <!-- غطاء الظرف العلوي -->
+        <div class="envelope-flap absolute top-0 left-0 right-0 h-[56%] z-20 pointer-events-none">
+          <svg class="w-full h-full" viewBox="0 0 400 145" preserveAspectRatio="none">
+            <polygon
+              points="0,0 400,0 200,142"
+              style="fill: var(--bg-surface-alt); stroke: var(--border-soft);"
+              stroke-width="1.4"
+            />
+          </svg>
+        </div>
+
+        <!-- ختم شمعي أنيق في منتصف الظرف -->
+        <div
+          class="wax-seal absolute left-1/2 top-[54%] -translate-x-1/2 -translate-y-1/2 z-30 w-13 h-13 sm:w-14 sm:h-14 rounded-full border-2 shadow-md flex items-center justify-center group-hover:scale-105"
+          style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary-deep)); border-color: var(--bg-card); color: var(--bg-card);"
+        >
+          <span class="font-serif-display text-lg sm:text-xl leading-none">♡</span>
+        </div>
+      </div>
+
+      <p class="mt-6 text-xs sm:text-sm themed-muted flex items-center gap-2">
+        <span>اضغطي على الظرف لفتح الرسالة</span>
+        <span class="themed-rose">✿</span>
+      </p>
+    </section>
+
+    <!-- 1.5) شاشة التنويه الهادئة بعد فتح الظرف وقبل ظهور الرسالة -->
+    <section
+      id="preface-stage"
+      class="hidden w-full max-w-lg mx-auto themed-card border rounded-3xl shadow-serene px-7 py-10 sm:px-10 sm:py-12 text-center"
+    >
+      <div
+        class="w-15 h-15 mx-auto mb-5 rounded-full themed-surface border flex items-center justify-center shadow-xs"
+        style="border-color: var(--accent-primary);"
+      >
+        <svg class="w-6 h-6 themed-rose" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M3 18v-6a9 9 0 0118 0v6" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21 19a2 2 0 01-2 2h-1a2 2 0 01-2-2v-3a2 2 0 012-2h3zM3 19a2 2 0 002 2h1a2 2 0 002-2v-3a2 2 0 00-2-2H3z" />
+        </svg>
+      </div>
+
+      <p class="text-xs themed-rose tracking-wide mb-2">✿ تنويه لطيف قبل القراءة ✿</p>
+
+      <h2
+        id="display-preface-title"
+        class="font-serif-display text-2xl sm:text-3xl font-bold mb-3 leading-snug"
+      >
+        البسي سماعتكِ
+      </h2>
+
+      <p
+        id="display-preface-subtitle"
+        class="text-sm sm:text-base themed-muted leading-relaxed max-w-md mx-auto mb-8"
+      >
+        خذي نفساً هادئاً، واستعدّي لقراءة هذه الكلمات بقلبٍ مطمئن
+      </p>
+
+      <button
+        type="button"
+        onclick="proceedToLetter()"
+        class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full border text-sm font-medium shadow-xs transition hover:-translate-y-0.5 cursor-pointer"
+        style="background-color: var(--accent-secondary-bg); border-color: var(--accent-primary); color: var(--text-main);"
+      >
+        <span>متابعة إلى الرسالة</span>
+        <span class="themed-rose">♡</span>
+      </button>
+    </section>
+
+    <!-- 2) ورقة الرسالة الرومانسية المفتوحة -->
+    <article
+      id="letter-stage"
+      class="hidden w-full max-w-2xl mx-auto themed-card border rounded-3xl shadow-serene px-6 py-8 sm:px-12 sm:py-12 relative"
+    >
+      <!-- إطار داخلي رقيق يعطي طابعاً أنثوياً ناعماً للورقة -->
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-3 rounded-2xl border opacity-55"
+        style="border-color: var(--border-soft);"
+      ></div>
+
+      <!-- شريط معاينة الصوت للمرسل فقط (مخفي تماماً عن مستلم الرابط) -->
+      <div
+        id="letter-audio-player-bar"
+        class="studio-only hidden relative z-10 mb-6 themed-surface border rounded-2xl px-4 py-3 flex items-center justify-between gap-3"
+      >
+        <div class="flex items-center gap-3 min-w-0">
+          <button
+            id="audio-play-pause-btn"
+            type="button"
+            onclick="toggleLetterAudioPlay()"
+            aria-label="معاينة تشغيل أو إيقاف المقطع الصوتي"
+            class="w-9 h-9 rounded-full border flex items-center justify-center shrink-0 transition cursor-pointer"
+            style="background-color: var(--accent-secondary-bg); border-color: var(--accent-primary); color: var(--text-main);"
+          >
+            <svg id="audio-icon-play" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+            <svg id="audio-icon-pause" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z" />
+            </svg>
+          </button>
+
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center gap-2">
+              <span id="audio-eq-indicator" class="inline-flex items-end gap-0.5 h-3 shrink-0" aria-hidden="true">
+                <span class="eq-bar eq-bar-1"></span>
+                <span class="eq-bar eq-bar-2"></span>
+                <span class="eq-bar eq-bar-3"></span>
+              </span>
+              <p id="display-audio-title" class="text-xs sm:text-sm font-medium truncate">
+                موسيقى هادئة مرافقة للرسالة
+              </p>
+              <span class="text-[11px] themed-subtle shrink-0">(معاينة المرسل)</span>
+            </div>
+            <div class="mt-1.5 flex items-center gap-2">
+              <input
+                id="audio-seek-slider"
+                type="range"
+                min="0"
+                max="100"
+                value="0"
+                oninput="seekLetterAudio(this.value)"
+                aria-label="موضع التشغيل الصوتي"
+                class="w-full h-1 rounded-lg cursor-pointer accent-[#C87B8E]"
+              />
+              <span id="audio-time-label" class="text-[11px] themed-subtle tabular-nums shrink-0" dir="ltr">
+                0:00
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <span id="audio-volume-badge" class="text-xs font-medium themed-accent shrink-0" dir="ltr">
+          70%
+        </span>
+      </div>
+
+      <!-- فاصل علوي هادئ بلمسة زهرة -->
+      <div class="relative z-10 flex items-center justify-center gap-3 themed-rose text-sm mb-6 select-none">
+        <span class="h-[1px] w-10 sm:w-16" style="background-color: var(--border-soft);"></span>
+        <span>✿</span>
+        <span class="h-[1px] w-10 sm:w-16" style="background-color: var(--border-soft);"></span>
+      </div>
+
+      <!-- ترويسة الرسالة (قابلة للنقر والتعديل المباشر) -->
+      <div class="relative z-10 text-center mb-8">
+        <p
+          id="display-recipient-line"
+          onclick="handleDirectFieldClick('recipient', this)"
+          class="editable-target inline-block text-sm sm:text-base themed-rose font-medium mb-2 px-2 py-0.5"
+          title="انقر لتعديل اسم أو لقب المستلم"
+        >
+          إلى: أجمل ما في أيامي
+        </p>
+        <div>
+          <h2
+            id="display-subject"
+            onclick="handleDirectFieldClick('subject', this)"
+            class="editable-target inline-block font-serif-display text-2xl sm:text-4xl font-bold leading-snug px-2 py-0.5"
+            title="انقر لتعديل عنوان الرسالة"
+          >
+            رسالة من القلب إليكِ
+          </h2>
+        </div>
+      </div>
+
+      <!-- فقرات الرسالة (مرتبة في المنتصف بسطور شعرية ناعمة + تعديل مباشر عند النقر) -->
+      <div id="display-body" class="relative z-10 space-y-5 text-center font-poetic-lines text-xl sm:text-[25px] leading-[2.25] sm:leading-[2.45]">
+        <!-- تُنشأ الفقرات برمجياً مع دعم التعديل المباشر -->
+      </div>
+
+      <!-- فاصل مزخرف خفيف -->
+      <div class="relative z-10 my-8 flex items-center justify-center gap-3 themed-subtle text-xs sm:text-sm select-none">
+        <span>┄┄┄</span>
+        <span class="themed-rose">♡</span>
+        <span>┄┄┄</span>
+      </div>
+
+      <!-- التوقيع (عبارة الختام واسم المرسل) -->
+      <div class="relative z-10 flex flex-col items-start sm:items-end text-right sm:text-left space-y-1">
+        <p
+          id="display-closing"
+          onclick="handleDirectFieldClick('closing', this)"
+          class="editable-target inline-block text-sm themed-muted px-2 py-0.5"
+          title="انقر لتعديل عبارة الختام"
+        >
+          دمتِ لي دائماً وأبداً،
+        </p>
+        <p
+          id="display-sender"
+          onclick="handleDirectFieldClick('sender', this)"
+          class="editable-target inline-block font-serif-display text-2xl sm:text-3xl font-bold px-2 py-0.5"
+          title="انقر لتعديل اسم المرسل"
+        >
+          محبّك
+        </p>
+      </div>
+
+      <!-- شريط أدوات أسفل الرسالة -->
+      <div id="letter-action-bar" class="relative z-10 mt-10 pt-6 border-t flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border-soft);">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- زر الانتقال إلى صفحة القصيدة -->
+          <button
+            id="go-to-poem-btn"
+            type="button"
+            onclick="openPoemStage()"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border text-xs sm:text-sm font-bold shadow-xs transition hover:-translate-y-0.5 cursor-pointer"
+            style="background: linear-gradient(135deg, var(--accent-secondary-bg), var(--bg-surface)); border-color: var(--accent-primary); color: var(--text-main);"
+          >
+            <span class="themed-rose">✿</span>
+            <span id="go-to-poem-btn-text">اقرئي القصيدة</span>
+            <span class="themed-rose">←</span>
+          </button>
+
+          <!-- نسخ الرسالة المنسقة -->
+          <button
+            type="button"
+            onclick="copyFormattedLetter()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full themed-surface themed-surface-alt border text-xs sm:text-sm font-medium transition cursor-pointer"
+          >
+            <svg class="w-4 h-4 themed-rose" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>نسخ الرسالة المنسقة</span>
+          </button>
+
+          <!-- مشاركة / نسخ الرابط المباشر -->
+          <button
+            type="button"
+            onclick="shareLetterLink()"
+            class="studio-only inline-flex items-center gap-2 px-4 py-2.5 rounded-full border text-xs sm:text-sm font-medium shadow-xs transition cursor-pointer"
+            style="background-color: var(--accent-secondary-bg); border-color: var(--accent-primary); color: var(--text-main);"
+          >
+            <svg class="w-4 h-4 themed-rose" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 010 5.656l-3 3a4 4 0 01-5.656-5.656l1.5-1.5m6.364-1.364a4 4 0 010-5.656l3-3a4 4 0 015.656 5.656l-1.5 1.5" />
+            </svg>
+            <span>مشاركة / نسخ الرابط</span>
+          </button>
+        </div>
+
+        <div class="studio-only flex flex-wrap items-center gap-2">
+          <!-- تفعيل وضع التعديل المباشر -->
+          <button
+            type="button"
+            onclick="toggleEditMode()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full themed-surface themed-surface-alt border text-xs sm:text-sm font-medium transition cursor-pointer"
+          >
+            <span class="themed-rose">✿</span>
+            <span>تعديل مباشر</span>
+          </button>
+
+          <!-- فتح لوحة التخصيص -->
+          <button
+            type="button"
+            onclick="openEditorDrawer()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-full themed-card themed-surface-alt border text-xs sm:text-sm font-medium transition cursor-pointer"
+          >
+            <span>لوحة التخصيص</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- مربع مشاركة الرابط وتوضيح آلية عمله -->
+      <div id="share-link-panel" class="studio-only relative z-10 mt-5 themed-surface border rounded-2xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="themed-rose text-sm">✿</span>
+            <h3 class="text-xs sm:text-sm font-bold">مشاركة الرسالة عبر رابط مباشر</h3>
+          </div>
+          <button
+            type="button"
+            onclick="copyShareLinkOnly()"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-medium transition cursor-pointer"
+            style="background-color: var(--accent-secondary-deep); color: var(--bg-card); border-color: var(--accent-secondary-deep);"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span id="copy-link-btn-label">نسخ الرابط</span>
+          </button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <input
+            id="share-link-input"
+            type="text"
+            readonly
+            aria-label="رابط مشاركة الرسالة"
+            onclick="this.select()"
+            class="w-full px-3 py-2 rounded-xl themed-card border text-xs themed-muted select-all focus:outline-none"
+            style="border-color: var(--border-soft);"
+          />
+        </div>
+
+        <p class="text-xs leading-relaxed themed-subtle">
+          يتم حفظ كامل نص الرسالة واسم المستلم والمرسل والفقرات والتنويه ورابط الصوت والثيم اللوني داخل رمز الرابط (<code class="px-1 py-0.5 rounded themed-card">#letter=...</code>) مباشرة دون الحاجة لخادم؛ وعند فتح الرابط ستظهر الرسالة بنفس تنسيقها وتخصيصها تلقائياً.
+        </p>
+
+        <!-- توضيح حالة النشر على الإنترنت وإمكانية ربط رابط نشر HTTPS -->
+        <div id="https-hosting-box" class="pt-2.5 border-t space-y-2.5" style="border-color: var(--border-soft);">
+          <div id="https-status-badge" class="text-xs font-medium flex items-center gap-1.5 themed-rose">
+            <span>•</span>
+            <span id="https-status-text">الصفحة الحالية غير منشورة على رابط HTTPS عام؛ الرابط يعمل حالياً على نفس المصدر/الملف الحالي فقط.</span>
+          </div>
+
+          <div class="space-y-1.5">
+            <label for="published-base-url-input" class="block text-xs font-medium themed-muted">
+              رابط صفحتك المنشورة على الإنترنت (اختياري — مثال: https://username.github.io/letter/)
+            </label>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input
+                id="published-base-url-input"
+                type="url"
+                dir="ltr"
+                oninput="handlePublishedBaseUrlInput(this.value)"
+                placeholder="https://example.github.io/romantic-letter/"
+                class="flex-1 px-3 py-2 rounded-xl themed-card border text-xs text-left focus:outline-none"
+                style="border-color: var(--border-soft);"
+              />
+              <button
+                type="button"
+                onclick="downloadStandaloneHtmlFile()"
+                class="inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl themed-card themed-surface-alt border text-xs font-medium transition cursor-pointer shrink-0"
+              >
+                <svg class="w-3.5 h-3.5 themed-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>تحميل index.html</span>
+              </button>
+            </div>
+          </div>
+
+          <p class="text-[11px] leading-relaxed themed-subtle">
+            لإرسال رابط يفتح على جهازها عبر الإنترنت: حمّل <code class="px-1 rounded themed-card">index.html</code> وارفعَه على استضافة مجانية (مثل GitHub Pages أو Netlify Drop)، ثم الصق رابط الصفحة المنشورة بالأعلى ليُولّد لك رابط <code class="px-1 rounded themed-card">https://...#letter=...</code> جاهزاً للإرسال.
+          </p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 3) صفحة القصيدة المستقلة -->
+    <section
+      id="poem-stage"
+      class="hidden w-full max-w-2xl mx-auto themed-card border rounded-3xl shadow-serene px-6 py-8 sm:px-12 sm:py-12 relative"
+    >
+      <!-- إطار داخلي ناعم -->
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-3 rounded-2xl border opacity-55"
+        style="border-color: var(--border-soft);"
+      ></div>
+
+      <!-- فاصل علوي هادئ -->
+      <div class="relative z-10 flex items-center justify-center gap-3 themed-rose text-sm mb-6 select-none">
+        <span class="h-[1px] w-10 sm:w-16" style="background-color: var(--border-soft);"></span>
+        <span>❀</span>
+        <span class="h-[1px] w-10 sm:w-16" style="background-color: var(--border-soft);"></span>
+      </div>
+
+      <!-- عنوان القصيدة -->
+      <div class="relative z-10 text-center mb-8">
+        <p class="text-xs sm:text-sm themed-rose font-medium mb-2">
+          ✿ أبياتٌ خُصّت لكِ ✿
+        </p>
+        <h2
+          id="display-poem-title"
+          class="font-serif-display text-2xl sm:text-4xl font-bold leading-snug"
+        >
+          قصيدةٌ في عينيكِ
+        </h2>
+      </div>
+
+      <!-- أبيات القصيدة -->
+      <div
+        id="display-poem-verses"
+        class="relative z-10 space-y-4 text-center font-serif-display text-lg sm:text-2xl leading-[2.2] sm:leading-[2.35]"
+      >
+        <!-- تُرسم الأبيات برمجياً -->
+      </div>
+
+      <!-- فاصل مزخرف خفيف -->
+      <div class="relative z-10 my-8 flex items-center justify-center gap-3 themed-subtle text-xs sm:text-sm select-none">
+        <span>┄┄┄</span>
+        <span class="themed-rose">♡</span>
+        <span>┄┄┄</span>
+      </div>
+
+      <!-- أزرار أسفل صفحة القصيدة -->
+      <div class="relative z-10 pt-4 border-t flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border-soft);">
+        <button
+          type="button"
+          onclick="backToLetterStage()"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full themed-surface themed-surface-alt border text-xs sm:text-sm font-medium transition cursor-pointer"
+        >
+          <span class="themed-rose">→</span>
+          <span>العودة إلى الرسالة</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="copyFormattedPoem()"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border text-xs sm:text-sm font-medium transition cursor-pointer"
+          style="background-color: var(--accent-secondary-bg); border-color: var(--accent-primary); color: var(--text-main);"
+        >
+          <svg class="w-4 h-4 themed-rose" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>نسخ القصيدة</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- لوحة التخصيص الجانبية وأدوات التعديل (متاحة للمرسل عند تحرير مسودته ومخفية في روابط المستلم) -->
+  <div id="editor-drawer-backdrop" class="studio-only hidden fixed inset-0 z-40 bg-black/25 backdrop-blur-[1px] transition-opacity" onclick="closeEditorDrawer()"></div>
+
+  <aside
+    id="editor-drawer"
+    aria-label="لوحة تخصيص الرسالة"
+    class="studio-only hidden fixed top-0 left-0 bottom-0 z-50 w-full max-w-md themed-card border-r shadow-2xl flex flex-col overflow-hidden"
+  >
+    <!-- رأس اللوحة -->
+    <div class="px-6 py-4 border-b themed-surface flex items-center justify-between shrink-0">
+      <div>
+        <h3 class="font-serif-display text-xl font-bold">لوحة التخصيص الفوري</h3>
+        <p class="text-xs themed-muted mt-0.5">كل تغيير يظهر فوراً على الرسالة والظرف</p>
+      </div>
+      <button
+        type="button"
+        onclick="closeEditorDrawer()"
+        class="w-9 h-9 rounded-full themed-surface-alt flex items-center justify-center themed-muted transition cursor-pointer"
+        aria-label="إغلاق لوحة التخصيص"
+      >
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- محتوى اللوحة القابل للتمرير -->
+    <div class="flex-1 overflow-y-auto px-6 py-5 space-y-5">
+
+      <!-- اسم أو لقب المستلم وعنوان الرسالة -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <div>
+          <label for="input-recipient" class="block text-xs font-medium themed-muted mb-1.5">
+            اسم أو لقب المستلم
+          </label>
+          <input
+            id="input-recipient"
+            type="text"
+            oninput="syncFieldFromDrawer('recipient', this.value)"
+            class="w-full px-3.5 py-2.5 rounded-xl themed-card border text-sm focus:outline-none"
+            style="border-color: var(--border-soft);"
+            placeholder="مثال: أجمل ما في أيامي"
+          />
+        </div>
+
+        <div>
+          <label for="input-subject" class="block text-xs font-medium themed-muted mb-1.5">
+            عنوان الرسالة
+          </label>
+          <input
+            id="input-subject"
+            type="text"
+            oninput="syncFieldFromDrawer('subject', this.value)"
+            class="w-full px-3.5 py-2.5 rounded-xl themed-card border text-sm focus:outline-none"
+            style="border-color: var(--border-soft);"
+            placeholder="مثال: رسالة من القلب إليكِ"
+          />
+        </div>
+      </div>
+
+      <!-- إدارة الفقرات النصية بشكل مستقل (إضافة / حذف / تعديل كل فقرة) -->
+      <div class="space-y-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <label class="block text-xs font-medium themed-muted">
+            الفقرات النصية للرسالة
+          </label>
+          <button
+            type="button"
+            onclick="addParagraph()"
+            class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg themed-surface themed-surface-alt border text-xs font-medium transition cursor-pointer"
+          >
+            <span>+</span>
+            <span>إضافة فقرة</span>
+          </button>
+        </div>
+
+        <div id="paragraphs-editor-list" class="space-y-2.5">
+          <!-- تُرسم حقول كل فقرة ديناميكياً -->
+        </div>
+      </div>
+
+      <!-- رموز زخرفية خفيفة بنقرة واحدة -->
+      <div class="themed-surface border rounded-2xl p-3.5">
+        <div class="flex items-center justify-between gap-2 mb-2">
+          <span class="text-xs font-medium themed-muted">إدراج رمز زخرفي خفيف في نهاية الفقرة النشطة:</span>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="insertSymbolIntoActiveParagraph(' ♡')" class="px-3 py-1.5 rounded-lg themed-card themed-surface-alt border text-xs transition cursor-pointer">♡ قلب هادئ</button>
+          <button type="button" onclick="insertSymbolIntoActiveParagraph(' ✿')" class="px-3 py-1.5 rounded-lg themed-card themed-surface-alt border text-xs transition cursor-pointer">✿ زهرة</button>
+          <button type="button" onclick="insertSymbolIntoActiveParagraph(' ❀')" class="px-3 py-1.5 rounded-lg themed-card themed-surface-alt border text-xs transition cursor-pointer">❀ وردة ناعمة</button>
+          <button type="button" onclick="insertSymbolIntoActiveParagraph(' ✧')" class="px-3 py-1.5 rounded-lg themed-card themed-surface-alt border text-xs transition cursor-pointer">✧ بريق خفيف</button>
+          <button type="button" onclick="insertSymbolIntoActiveParagraph('\n┄┄┄ ✿ ┄┄┄')" class="px-3 py-1.5 rounded-lg themed-card themed-surface-alt border text-xs transition cursor-pointer">┄ فاصل هادئ</button>
+        </div>
+      </div>
+
+      <!-- عبارة الختام واسم المرسل -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+        <div>
+          <label for="input-closing" class="block text-xs font-medium themed-muted mb-1.5">
+            عبارة الختام
+          </label>
+          <input
+            id="input-closing"
+            type="text"
+            oninput="syncFieldFromDrawer('closing', this.value)"
+            class="w-full px-3.5 py-2.5 rounded-xl themed-card border text-sm focus:outline-none"
+            style="border-color: var(--border-soft);"
+            placeholder="دمتِ لي دائماً وأبداً،"
+          />
+        </div>
+
+        <div>
+          <label for="input-sender" class="block text-xs font-medium themed-muted mb-1.5">
+            اسم المرسل
+          </label>
+          <input
+            id="input-sender"
+            type="text"
+            oninput="syncFieldFromDrawer('sender', this.value)"
+            class="w-full px-3.5 py-2.5 rounded-xl themed-card border text-sm focus:outline-none"
+            style="border-color: var(--border-soft);"
+            placeholder="اسمك"
+          />
+        </div>
+      </div>
+
+      <!-- إعدادات صفحة القصيدة -->
+      <div class="themed-surface border rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="block text-xs font-bold">صفحة القصيدة (بعد الرسالة)</span>
+            <span class="block text-[11px] themed-subtle">تظهر بزر انتقال في أسفل الرسالة</span>
+          </div>
+          <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-medium">
+            <input
+              id="input-poem-enabled"
+              type="checkbox"
+              onchange="togglePoemEnabled(this.checked)"
+              class="w-4 h-4 accent-[#C87B8E] cursor-pointer"
+            />
+            <span id="poem-enabled-label">مفعّلة</span>
+          </label>
+        </div>
+
+        <div id="poem-fields-group" class="space-y-2.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <label for="input-poem-btn-label" class="block text-xs font-medium themed-muted mb-1">
+                نص الزر أسفل الرسالة
+              </label>
+              <input
+                id="input-poem-btn-label"
+                type="text"
+                oninput="syncFieldFromDrawer('poemButtonLabel', this.value)"
+                class="w-full px-3 py-2 rounded-xl themed-card border text-xs sm:text-sm focus:outline-none"
+                style="border-color: var(--border-soft);"
+                placeholder="مثال: اقرئي القصيدة"
+              />
+            </div>
+
+            <div>
+              <label for="input-poem-title" class="block text-xs font-medium themed-muted mb-1">
+                عنوان القصيدة
+              </label>
+              <input
+                id="input-poem-title"
+                type="text"
+                oninput="syncFieldFromDrawer('poemTitle', this.value)"
+                class="w-full px-3 py-2 rounded-xl themed-card border text-xs sm:text-sm focus:outline-none"
+                style="border-color: var(--border-soft);"
+                placeholder="مثال: قصيدةٌ في عينيكِ"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="input-poem-text" class="block text-xs font-medium themed-muted mb-1">
+              أبيات القصيدة (كل بيت في سطر مستقل)
+            </label>
+            <textarea
+              id="input-poem-text"
+              rows="5"
+              oninput="syncFieldFromDrawer('poemText', this.value)"
+              class="w-full px-3 py-2 rounded-xl themed-card border text-xs sm:text-sm leading-relaxed focus:outline-none"
+              style="border-color: var(--border-soft);"
+              placeholder="اكتب أبيات القصيدة هنا..."
+            ></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- إعدادات شاشة التنويه قبل الرسالة (مثل: البسي سماعتكِ) -->
+      <div class="themed-surface border rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="block text-xs font-bold">شاشة تنويه قبل الرسالة</span>
+            <span class="block text-[11px] themed-subtle">تظهر مباشرة بعد فتح الظرف وقبل عرض الرسالة</span>
+          </div>
+          <label class="inline-flex items-center gap-2 cursor-pointer text-xs font-medium">
+            <input
+              id="input-preface-enabled"
+              type="checkbox"
+              onchange="togglePrefaceEnabled(this.checked)"
+              class="w-4 h-4 accent-[#C87B8E] cursor-pointer"
+            />
+            <span id="preface-enabled-label">مفعّلة</span>
+          </label>
+        </div>
+
+        <div id="preface-fields-group" class="space-y-2.5">
+          <div>
+            <label for="input-preface-title" class="block text-xs font-medium themed-muted mb-1">
+              عنوان التنويه
+            </label>
+            <input
+              id="input-preface-title"
+              type="text"
+              oninput="syncFieldFromDrawer('prefaceTitle', this.value)"
+              class="w-full px-3.5 py-2 rounded-xl themed-card border text-sm focus:outline-none"
+              style="border-color: var(--border-soft);"
+              placeholder="مثال: البسي سماعتكِ"
+            />
+          </div>
+
+          <div>
+            <label for="input-preface-subtitle" class="block text-xs font-medium themed-muted mb-1">
+              وصف قصير تحت التنويه
+            </label>
+            <input
+              id="input-preface-subtitle"
+              type="text"
+              oninput="syncFieldFromDrawer('prefaceSubtitle', this.value)"
+              class="w-full px-3.5 py-2 rounded-xl themed-card border text-sm focus:outline-none"
+              style="border-color: var(--border-soft);"
+              placeholder="مثال: خذي نفساً هادئاً، واستعدّي لقراءة هذه الكلمات..."
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- إعدادات مشغل MP3 التلقائي بعد شاشة التنويه -->
+      <div class="themed-surface border rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <span class="block text-xs font-bold">مقطع صوتي / MP3 مرافق</span>
+            <span class="block text-[11px] themed-subtle">يبدأ التشغيل تلقائياً فور فتح الرسالة بعد التنويه</span>
+          </div>
+          <span class="text-xs themed-rose font-medium">♪</span>
+        </div>
+
+        <div class="space-y-2.5">
+          <div>
+            <label for="input-audio-title" class="block text-xs font-medium themed-muted mb-1">
+              اسم المقطع الصوتي
+            </label>
+            <input
+              id="input-audio-title"
+              type="text"
+              oninput="syncFieldFromDrawer('audioTitle', this.value)"
+              class="w-full px-3.5 py-2 rounded-xl themed-card border text-sm focus:outline-none"
+              style="border-color: var(--border-soft);"
+              placeholder="مثال: موسيقى هادئة مرافقة للرسالة"
+            />
+          </div>
+
+          <div>
+            <label for="input-audio-url" class="block text-xs font-medium themed-muted mb-1">
+              رابط ملف MP3 مباشر (https://...mp3)
+            </label>
+            <input
+              id="input-audio-url"
+              type="url"
+              dir="ltr"
+              oninput="handleAudioUrlInput(this.value)"
+              class="w-full px-3.5 py-2 rounded-xl themed-card border text-xs text-left focus:outline-none"
+              style="border-color: var(--border-soft);"
+              placeholder="https://example.com/music.mp3"
+            />
+          </div>
+
+          <!-- متحكم مستوى صوت الأغنية (خاص بالمرسل فقط ولا يظهر للمستلم) -->
+          <div class="themed-card border rounded-xl p-3 space-y-1.5" style="border-color: var(--border-soft);">
+            <div class="flex items-center justify-between text-xs">
+              <label for="input-audio-volume" class="font-medium themed-muted">
+                مستوى صوت الأغنية عند المستلم
+              </label>
+              <span id="input-audio-volume-label" class="font-bold themed-rose tabular-nums" dir="ltr">
+                70%
+              </span>
+            </div>
+            <input
+              id="input-audio-volume"
+              type="range"
+              min="5"
+              max="100"
+              step="1"
+              value="70"
+              oninput="handleAudioVolumeChange(this.value)"
+              class="w-full h-1.5 rounded-lg cursor-pointer accent-[#C87B8E]"
+            />
+            <p class="text-[11px] themed-subtle">
+              يُحفظ هذا المستوى داخل الرابط ويعمل تلقائياً في الخلفية دون إظهار أزرار تحكم للمستلم.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl themed-card themed-surface-alt border text-xs font-medium cursor-pointer transition">
+              <svg class="w-3.5 h-3.5 themed-accent" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+              </svg>
+              <span>اختيار ملف MP3 من جهازك</span>
+              <input
+                id="input-audio-file"
+                type="file"
+                accept="audio/mp3,audio/mpeg,audio/*"
+                onchange="handleLocalAudioFileSelect(this)"
+                class="hidden"
+              />
+            </label>
+
+            <button
+              type="button"
+              onclick="clearLetterAudio()"
+              class="text-xs themed-rose hover:underline cursor-pointer"
+            >
+              إزالة الصوت
+            </button>
+          </div>
+
+          <p class="text-[11px] leading-relaxed themed-subtle">
+            ملاحظة: عند مشاركة الرسالة كرابط معها، استخدم رابط <code class="px-1 rounded themed-card">https://...mp3</code> مباشر أو ضع ملف <code class="px-1 rounded themed-card">song.mp3</code> بجانب <code class="px-1 rounded themed-card">index.html</code> في نفس الاستضافة واكتب <code class="px-1 rounded themed-card">song.mp3</code> ليعمل على جهازها.
+          </p>
+        </div>
+      </div>
+
+      <!-- اختيار الثيم اللوني الهادئ -->
+      <div>
+        <span class="block text-xs font-medium themed-muted mb-2">الثيم اللوني الهادئ</span>
+        <div class="grid grid-cols-2 gap-2">
+          <button
+            type="button"
+            data-theme-option="midnight-rose"
+            onclick="selectTheme('midnight-rose')"
+            class="theme-choice-btn px-3 py-2.5 rounded-xl border text-xs font-medium flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <span class="w-3 h-3 rounded-full bg-[#1C1216] border border-[#E2A2B2]"></span>
+            <span>ليلي بلمسة وردية</span>
+          </button>
+
+          <button
+            type="button"
+            data-theme-option="rose-blush"
+            onclick="selectTheme('rose-blush')"
+            class="theme-choice-btn px-3 py-2.5 rounded-xl border text-xs font-medium flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <span class="w-3 h-3 rounded-full bg-[#D48C9C] border border-black/10"></span>
+            <span>وردي هادئ</span>
+          </button>
+
+          <button
+            type="button"
+            data-theme-option="petal-silk"
+            onclick="selectTheme('petal-silk')"
+            class="theme-choice-btn px-3 py-2.5 rounded-xl border text-xs font-medium flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <span class="w-3 h-3 rounded-full bg-[#C97E95] border border-black/10"></span>
+            <span>بتلات حريرية</span>
+          </button>
+
+          <button
+            type="button"
+            data-theme-option="cream-gold"
+            onclick="selectTheme('cream-gold')"
+            class="theme-choice-btn px-3 py-2.5 rounded-xl border text-xs font-medium flex items-center justify-center gap-2 transition cursor-pointer"
+          >
+            <span class="w-3 h-3 rounded-full bg-[#C5A467] border border-black/10"></span>
+            <span>كريمي ذهبي</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- مستوى الحركة الناعمة -->
+      <div>
+        <span class="block text-xs font-medium themed-muted mb-2">مستوى الحركة الناعمة</span>
+        <div class="grid grid-cols-3 gap-2">
+          <button
+            type="button"
+            data-motion-option="gentle"
+            onclick="selectMotion('gentle')"
+            class="motion-choice-btn px-3 py-2 rounded-xl border text-xs font-medium transition cursor-pointer"
+          >
+            ناعمة
+          </button>
+          <button
+            type="button"
+            data-motion-option="calm"
+            onclick="selectMotion('calm')"
+            class="motion-choice-btn px-3 py-2 rounded-xl border text-xs font-medium transition cursor-pointer"
+          >
+            أهدأ
+          </button>
+          <button
+            type="button"
+            data-motion-option="none"
+            onclick="selectMotion('none')"
+            class="motion-choice-btn px-3 py-2 rounded-xl border text-xs font-medium transition cursor-pointer"
+          >
+            ثابت (تقليل الحركة)
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- تذييل لوحة التخصيص -->
+    <div class="px-6 py-4 border-t themed-surface flex flex-wrap items-center justify-between gap-2 shrink-0">
+      <button
+        type="button"
+        onclick="resetDefaultLetter()"
+        class="px-3.5 py-2.5 rounded-xl themed-surface-alt themed-muted text-xs sm:text-sm font-medium transition cursor-pointer"
+      >
+        استعادة النص الافتراضي
+      </button>
+
+      <div class="flex items-center gap-2">
+        <button
+          type="button"
+          onclick="shareLetterLink()"
+          class="px-3.5 py-2.5 rounded-xl themed-card themed-surface-alt border text-xs sm:text-sm font-medium transition cursor-pointer"
+        >
+          نسخ الرابط
+        </button>
+        <button
+          type="button"
+          onclick="closeEditorDrawer()"
+          class="px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium shadow-xs transition cursor-pointer"
+          style="background-color: var(--accent-secondary-deep); color: var(--bg-card);"
+        >
+          تم
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- إشعار عائم بسيط -->
+  <div
+    id="toast-notification"
+    role="status"
+    aria-live="polite"
+    class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium shadow-lg border"
+    style="background-color: var(--accent-secondary-deep); color: var(--bg-card); border-color: var(--accent-primary);"
+  ></div>
+
+  <script>
+    /**
+     * الرسالة الافتراضية الهادئة بثيم ليلي دافئ ولمسة وردية وترتيب مركزي في المنتصف
+     */
+    const DEFAULT_LETTER = Object.freeze({
+      recipient: 'أجمل ما في أيامي',
+      subject: 'رسالة من القلب إليكِ',
+      paragraphs: [
+        'يجيءُ ديسمبرُ\nوأجيءُ أحملُ في يديَّ حكايةً\nخبّأتُها عامًا كاملًا\nكي أقولَ لكِ',
+        'كم كنتِ في أيّامي\nوكم كنتِ في قلبي\nوكم مرّةً\nرأيتُ وجهَكِ في خيالي\nحينَ أشتاقُ إليكِ'
+      ],
+      closing: 'دمتِ لي دائماً وأبداً،',
+      sender: 'محبّك',
+      poemEnabled: true,
+      poemButtonLabel: 'اقرئي القصيدة',
+      poemTitle: 'قصيدةٌ في عينيكِ',
+      poemText: 'يا أجملَ الأقدارِ في أيّامي\nوأرقَّ ما مرَّتْ بهِ أحلامي\nفي عينيكِ يهدأُ كلُّ ما في خاطري\nوتطيبُ في قربِكِ جميعُ أعوامي',
+      prefaceEnabled: true,
+      prefaceTitle: 'البسي سماعتكِ',
+      prefaceSubtitle: 'خذي نفساً هادئاً، واستعدّي لقراءة هذه الكلمات بقلبٍ مطمئن',
+      audioUrl: '',
+      audioTitle: 'موسيقى هادئة مرافقة للرسالة',
+      audioVolume: 0.7,
+      theme: 'midnight-rose',
+      motion: 'gentle'
+    });
+
+    function createDefaultLetter() {
+      return {
+        recipient: DEFAULT_LETTER.recipient,
+        subject: DEFAULT_LETTER.subject,
+        paragraphs: [...DEFAULT_LETTER.paragraphs],
+        closing: DEFAULT_LETTER.closing,
+        sender: DEFAULT_LETTER.sender,
+        poemEnabled: DEFAULT_LETTER.poemEnabled,
+        poemButtonLabel: DEFAULT_LETTER.poemButtonLabel,
+        poemTitle: DEFAULT_LETTER.poemTitle,
+        poemText: DEFAULT_LETTER.poemText,
+        prefaceEnabled: DEFAULT_LETTER.prefaceEnabled,
+        prefaceTitle: DEFAULT_LETTER.prefaceTitle,
+        prefaceSubtitle: DEFAULT_LETTER.prefaceSubtitle,
+        audioUrl: DEFAULT_LETTER.audioUrl,
+        audioTitle: DEFAULT_LETTER.audioTitle,
+        audioVolume: DEFAULT_LETTER.audioVolume,
+        theme: DEFAULT_LETTER.theme,
+        motion: DEFAULT_LETTER.motion
+      };
+    }
+
+    // حالة التطبيق الأساسية الموحّدة
+    const appState = {
+      isEnvelopeOpen: false,
+      isEditMode: false,
+      isSharedRecipientView: false,
+      activeParagraphIndex: 0,
+      localAudioObjectUrl: '',
+      letter: createDefaultLetter()
+    };
+
+    const state = appState;
+
+    const DRAFT_STORAGE_KEY = 'serene_romantic_letter_draft_v2';
+    const PUBLISHED_BASE_URL_KEY = 'serene_letter_published_base_url';
+
+    function getEffectiveAudioSrc() {
+      if (appState.localAudioObjectUrl) return appState.localAudioObjectUrl;
+      return String(appState.letter.audioUrl || '').trim();
+    }
+
+    function formatAudioSeconds(sec) {
+      const safe = Number.isFinite(sec) && sec > 0 ? Math.floor(sec) : 0;
+      const mins = Math.floor(safe / 60);
+      const rem = safe % 60;
+      return `${mins}:${rem < 10 ? '0' : ''}${rem}`;
+    }
+
+    function toggleLetterAudioPlay() {
+      const audioEl = document.getElementById('letter-audio-element');
+      if (!audioEl || !getEffectiveAudioSrc()) return;
+      if (audioEl.paused) {
+        audioEl.play().catch(() => {});
+      } else {
+        audioEl.pause();
+      }
+      updateAudioPlayerControlsUI();
+    }
+
+    function seekLetterAudio(percentVal) {
+      const audioEl = document.getElementById('letter-audio-element');
+      if (!audioEl || !Number.isFinite(audioEl.duration) || audioEl.duration <= 0) return;
+      const pct = Math.max(0, Math.min(100, Number(percentVal) || 0));
+      audioEl.currentTime = (pct / 100) * audioEl.duration;
+      updateAudioPlayerControlsUI();
+    }
+
+    function stopLetterAudio() {
+      const audioEl = document.getElementById('letter-audio-element');
+      if (!audioEl) return;
+      audioEl.pause();
+      try {
+        audioEl.currentTime = 0;
+      } catch (_) {}
+      updateAudioPlayerControlsUI();
+    }
+
+    /**
+     * الحصول على مستوى الصوت المضبوط من المرسل (بين 0.05 و 1)
+     */
+    function getConfiguredAudioVolume() {
+      const num = Number(appState.letter.audioVolume);
+      if (!Number.isFinite(num)) return DEFAULT_LETTER.audioVolume;
+      return Math.max(0.05, Math.min(1, num));
+    }
+
+    /**
+     * تحديث مصدر عنصر الصوت ومستواه وواجهة معاينة المرسل فقط
+     */
+    function syncAudioElementSource() {
+      const audioEl = document.getElementById('letter-audio-element');
+      const playerBar = document.getElementById('letter-audio-player-bar');
+      const titleEl = document.getElementById('display-audio-title');
+      const volBadge = document.getElementById('audio-volume-badge');
+      if (!audioEl) return;
+
+      const src = getEffectiveAudioSrc();
+      const safeTitle = String(appState.letter.audioTitle || '').trim() || DEFAULT_LETTER.audioTitle;
+      const vol = getConfiguredAudioVolume();
+
+      audioEl.volume = vol;
+      audioEl.muted = false;
+
+      if (titleEl) {
+        titleEl.textContent = safeTitle;
+      }
+      if (volBadge) {
+        volBadge.textContent = `${Math.round(vol * 100)}%`;
+      }
+
+      if (!src) {
+        audioEl.pause();
+        audioEl.removeAttribute('src');
+        audioEl.load();
+        if (playerBar) playerBar.classList.add('hidden');
+        updateAudioPlayerControlsUI();
+        return;
+      }
+
+      if (playerBar && !appState.isSharedRecipientView) {
+        playerBar.classList.remove('hidden');
+      } else if (playerBar) {
+        playerBar.classList.add('hidden');
+      }
+
+      if (audioEl.getAttribute('data-current-src') !== src) {
+        audioEl.src = src;
+        audioEl.setAttribute('data-current-src', src);
+        audioEl.loop = true;
+      }
+      updateAudioPlayerControlsUI();
+    }
+
+    /**
+     * بدء تشغيل MP3 تلقائياً بمستوى الصوت الذي حدده المرسل بعد شاشة التنويه
+     */
+    function startLetterAudioAutoplay() {
+      const audioEl = document.getElementById('letter-audio-element');
+      const src = getEffectiveAudioSrc();
+      if (!audioEl || !src) return;
+
+      syncAudioElementSource();
+      audioEl.volume = getConfiguredAudioVolume();
+      audioEl.muted = false;
+      const playPromise = audioEl.play();
+      if (playPromise && typeof playPromise.then === 'function') {
+        playPromise
+          .then(() => {
+            updateAudioPlayerControlsUI();
+          })
+          .catch((err) => {
+            console.warn('تعذر التشغيل التلقائي للصوت:', err);
+            updateAudioPlayerControlsUI();
+          });
+      } else {
+        updateAudioPlayerControlsUI();
+      }
+    }
+
+    /**
+     * تعديل مستوى صوت الأغنية من لوحة تحكم المرسل فقط
+     */
+    function handleAudioVolumeChange(percentValue) {
+      if (appState.isSharedRecipientView) return;
+      const clampedPercent = Math.max(5, Math.min(100, Number(percentValue) || 70));
+      appState.letter.audioVolume = Number((clampedPercent / 100).toFixed(2));
+
+      const labelEl = document.getElementById('input-audio-volume-label');
+      if (labelEl) {
+        labelEl.textContent = `${clampedPercent}%`;
+      }
+
+      syncAudioElementSource();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * تحديث أيقونات وشريط التقدم لمشغل معاينة المرسل
+     */
+    function updateAudioPlayerControlsUI() {
+      const audioEl = document.getElementById('letter-audio-element');
+      const playIcon = document.getElementById('audio-icon-play');
+      const pauseIcon = document.getElementById('audio-icon-pause');
+      const eqIndicator = document.getElementById('audio-eq-indicator');
+      const slider = document.getElementById('audio-seek-slider');
+      const timeLabel = document.getElementById('audio-time-label');
+
+      if (!audioEl) return;
+
+      const isPlaying = !audioEl.paused && !audioEl.ended;
+      if (playIcon) playIcon.classList.toggle('hidden', isPlaying);
+      if (pauseIcon) pauseIcon.classList.toggle('hidden', !isPlaying);
+      if (eqIndicator) eqIndicator.classList.toggle('is-playing', isPlaying);
+
+      if (slider && Number.isFinite(audioEl.duration) && audioEl.duration > 0) {
+        slider.value = String(Math.round((audioEl.currentTime / audioEl.duration) * 100));
+      } else if (slider) {
+        slider.value = '0';
+      }
+
+      if (timeLabel) {
+        timeLabel.textContent = formatAudioSeconds(audioEl.currentTime);
+      }
+    }
+
+    /**
+     * ربط مستمعات عنصر الصوت مرة واحدة
+     */
+    function bindAudioElementListeners() {
+      const audioEl = document.getElementById('letter-audio-element');
+      if (!audioEl || audioEl.dataset.bound === '1') return;
+      audioEl.dataset.bound = '1';
+
+      audioEl.addEventListener('play', updateAudioPlayerControlsUI);
+      audioEl.addEventListener('pause', updateAudioPlayerControlsUI);
+      audioEl.addEventListener('ended', updateAudioPlayerControlsUI);
+      audioEl.addEventListener('timeupdate', updateAudioPlayerControlsUI);
+      audioEl.addEventListener('loadedmetadata', updateAudioPlayerControlsUI);
+    }
+
+    /**
+     * معالجة إدخال رابط MP3 في لوحة التخصيص
+     */
+    function handleAudioUrlInput(rawUrl) {
+      if (appState.isSharedRecipientView) return;
+      if (appState.localAudioObjectUrl) {
+        URL.revokeObjectURL(appState.localAudioObjectUrl);
+        appState.localAudioObjectUrl = '';
+      }
+      appState.letter.audioUrl = String(rawUrl || '').trim();
+      syncAudioElementSource();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * اختيار ملف MP3 محلي من جهاز المستخدم للمعاينة الفورية
+     */
+    function handleLocalAudioFileSelect(inputEl) {
+      if (appState.isSharedRecipientView || !inputEl || !inputEl.files || !inputEl.files[0]) return;
+      const file = inputEl.files[0];
+
+      if (appState.localAudioObjectUrl) {
+        URL.revokeObjectURL(appState.localAudioObjectUrl);
+      }
+      appState.localAudioObjectUrl = URL.createObjectURL(file);
+
+      const cleanName = file.name.replace(/\.[^/.]+$/, '');
+      if (!appState.letter.audioTitle || appState.letter.audioTitle === DEFAULT_LETTER.audioTitle) {
+        appState.letter.audioTitle = cleanName;
+      }
+
+      if (!appState.letter.audioUrl) {
+        appState.letter.audioUrl = file.name;
+      }
+
+      renderEditorForm();
+      syncAudioElementSource();
+      updateShareLinkField();
+      saveDraftToStorage();
+      showToast('تم تحميل الملف الصوتي للمعاينة');
+    }
+
+    /**
+     * إزالة المقطع الصوتي من الرسالة
+     */
+    function clearLetterAudio() {
+      if (appState.isSharedRecipientView) return;
+      if (appState.localAudioObjectUrl) {
+        URL.revokeObjectURL(appState.localAudioObjectUrl);
+        appState.localAudioObjectUrl = '';
+      }
+      appState.letter.audioUrl = '';
+      const fileInput = document.getElementById('input-audio-file');
+      if (fileInput) fileInput.value = '';
+      renderEditorForm();
+      syncAudioElementSource();
+      updateShareLinkField();
+      saveDraftToStorage();
+      showToast('تمت إزالة الصوت');
+    }
+
+    /**
+     * ترميز بيانات الرسالة إلى نص URL-safe Base64 مع دعم كامل للغة العربية والرموز
+     */
+    function encodeLetterPayload(customLetter) {
+      try {
+        const source = customLetter || appState.letter;
+        const payload = {
+          r: String(source.recipient || '').trim(),
+          s: String(source.subject || '').trim(),
+          p: Array.isArray(source.paragraphs)
+            ? source.paragraphs.map((item) => String(item ?? ''))
+            : [...DEFAULT_LETTER.paragraphs],
+          c: String(source.closing || '').trim(),
+          n: String(source.sender || '').trim(),
+          pme: source.poemEnabled !== false ? 1 : 0,
+          pmb: String(source.poemButtonLabel || '').trim(),
+          pmt: String(source.poemTitle || '').trim(),
+          pmx: String(source.poemText || '').trim(),
+          pe: source.prefaceEnabled !== false ? 1 : 0,
+          pt: String(source.prefaceTitle || '').trim(),
+          ps: String(source.prefaceSubtitle || '').trim(),
+          au: String(source.audioUrl || '').trim(),
+          at: String(source.audioTitle || '').trim(),
+          av: Math.round(getConfiguredAudioVolume() * 100),
+          t: ['midnight-rose', 'rose-blush', 'petal-silk', 'cream-gold'].includes(source.theme)
+            ? source.theme
+            : DEFAULT_LETTER.theme,
+          m: ['gentle', 'calm', 'none'].includes(source.motion)
+            ? source.motion
+            : DEFAULT_LETTER.motion
+        };
+
+        const jsonStr = JSON.stringify(payload);
+        const bytes = new TextEncoder().encode(jsonStr);
+        let binary = '';
+        for (let i = 0; i < bytes.length; i++) {
+          binary += String.fromCharCode(bytes[i]);
+        }
+        const base64 = btoa(binary);
+        return base64.replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/g, '');
+      } catch (err) {
+        console.warn('تعذر ترميز بيانات الرسالة:', err);
+        return '';
+      }
+    }
+
+    /**
+     * فك ترميز بيانات الرسالة من رمز الرابط بأمان حتى مع وجود رموز غير مكتملة
+     */
+    function decodeLetterPayload(token) {
+      try {
+        if (!token || typeof token !== 'string') return null;
+
+        let normalized = decodeURIComponent(token.trim())
+          .replace(/-/g, '+')
+          .replace(/_/g, '/')
+          .replace(/[^A-Za-z0-9+/=]/g, '');
+
+        if (!normalized) return null;
+
+        while (normalized.length % 4 !== 0) {
+          normalized += '=';
+        }
+
+        const binary = atob(normalized);
+        const bytes = new Uint8Array(binary.length);
+        for (let i = 0; i < binary.length; i++) {
+          bytes[i] = binary.charCodeAt(i);
+        }
+
+        const jsonStr = new TextDecoder().decode(bytes);
+        const parsed = JSON.parse(jsonStr);
+        if (!parsed || typeof parsed !== 'object') return null;
+
+        const rawParagraphs = Array.isArray(parsed.p)
+          ? parsed.p
+          : (Array.isArray(parsed.paragraphs) ? parsed.paragraphs : null);
+
+        const cleanedParagraphs = rawParagraphs
+          ? rawParagraphs.map((item) => String(item ?? '')).filter((txt) => txt.trim().length > 0)
+          : [];
+
+        const rawVol = parsed.av !== undefined ? Number(parsed.av) / 100 : (parsed.audioVolume !== undefined ? Number(parsed.audioVolume) : DEFAULT_LETTER.audioVolume);
+        const safeVol = Number.isFinite(rawVol) ? Math.max(0.05, Math.min(1, rawVol)) : DEFAULT_LETTER.audioVolume;
+
+        return {
+          recipient: String(parsed.r ?? parsed.recipient ?? DEFAULT_LETTER.recipient),
+          subject: String(parsed.s ?? parsed.subject ?? DEFAULT_LETTER.subject),
+          paragraphs: cleanedParagraphs.length > 0 ? cleanedParagraphs : [...DEFAULT_LETTER.paragraphs],
+          closing: String(parsed.c ?? parsed.closing ?? DEFAULT_LETTER.closing),
+          sender: String(parsed.n ?? parsed.sender ?? DEFAULT_LETTER.sender),
+          poemEnabled: parsed.pme !== undefined ? Boolean(parsed.pme) : (parsed.poemEnabled !== undefined ? Boolean(parsed.poemEnabled) : DEFAULT_LETTER.poemEnabled),
+          poemButtonLabel: String(parsed.pmb ?? parsed.poemButtonLabel ?? DEFAULT_LETTER.poemButtonLabel),
+          poemTitle: String(parsed.pmt ?? parsed.poemTitle ?? DEFAULT_LETTER.poemTitle),
+          poemText: String(parsed.pmx ?? parsed.poemText ?? DEFAULT_LETTER.poemText),
+          prefaceEnabled: parsed.pe !== undefined ? Boolean(parsed.pe) : (parsed.prefaceEnabled !== undefined ? Boolean(parsed.prefaceEnabled) : DEFAULT_LETTER.prefaceEnabled),
+          prefaceTitle: String(parsed.pt ?? parsed.prefaceTitle ?? DEFAULT_LETTER.prefaceTitle),
+          prefaceSubtitle: String(parsed.ps ?? parsed.prefaceSubtitle ?? DEFAULT_LETTER.prefaceSubtitle),
+          audioUrl: String(parsed.au ?? parsed.audioUrl ?? DEFAULT_LETTER.audioUrl),
+          audioTitle: String(parsed.at ?? parsed.audioTitle ?? DEFAULT_LETTER.audioTitle),
+          audioVolume: safeVol,
+          theme: String(parsed.t ?? parsed.theme ?? DEFAULT_LETTER.theme),
+          motion: String(parsed.m ?? parsed.motion ?? DEFAULT_LETTER.motion)
+        };
+      } catch (err) {
+        console.warn('تعذر فك ترميز بيانات الرسالة من الرابط:', err);
+        return null;
+      }
+    }
+
+    /**
+     * تطبيق كائن رسالة تم فك ترميزه أو تحميله على حالة التطبيق
+     */
+    function applyDecodedLetterToState(decoded) {
+      if (!decoded || typeof decoded !== 'object') return false;
+
+      const validThemes = ['midnight-rose', 'rose-blush', 'petal-silk', 'cream-gold'];
+      const validMotions = ['gentle', 'calm', 'none'];
+
+      const rawParagraphs = Array.isArray(decoded.paragraphs)
+        ? decoded.paragraphs.map((p) => String(p ?? ''))
+        : [...DEFAULT_LETTER.paragraphs];
+
+      const nonEmptyParagraphs = rawParagraphs.filter((p) => p.trim().length > 0);
+      const rawVol = Number(decoded.audioVolume);
+      const safeVol = Number.isFinite(rawVol) ? Math.max(0.05, Math.min(1, rawVol)) : DEFAULT_LETTER.audioVolume;
+
+      const normalizedTheme = decoded.theme === 'warm-sand' ? 'petal-silk' : decoded.theme;
+
+      appState.letter = {
+        recipient: String(decoded.recipient ?? DEFAULT_LETTER.recipient),
+        subject: String(decoded.subject ?? DEFAULT_LETTER.subject),
+        paragraphs: nonEmptyParagraphs.length > 0 ? nonEmptyParagraphs : [...DEFAULT_LETTER.paragraphs],
+        closing: String(decoded.closing ?? DEFAULT_LETTER.closing),
+        sender: String(decoded.sender ?? DEFAULT_LETTER.sender),
+        poemEnabled: decoded.poemEnabled !== undefined ? Boolean(decoded.poemEnabled) : DEFAULT_LETTER.poemEnabled,
+        poemButtonLabel: String(decoded.poemButtonLabel ?? DEFAULT_LETTER.poemButtonLabel),
+        poemTitle: String(decoded.poemTitle ?? DEFAULT_LETTER.poemTitle),
+        poemText: String(decoded.poemText ?? DEFAULT_LETTER.poemText),
+        prefaceEnabled: decoded.prefaceEnabled !== undefined ? Boolean(decoded.prefaceEnabled) : DEFAULT_LETTER.prefaceEnabled,
+        prefaceTitle: String(decoded.prefaceTitle ?? DEFAULT_LETTER.prefaceTitle),
+        prefaceSubtitle: String(decoded.prefaceSubtitle ?? DEFAULT_LETTER.prefaceSubtitle),
+        audioUrl: String(decoded.audioUrl ?? DEFAULT_LETTER.audioUrl),
+        audioTitle: String(decoded.audioTitle ?? DEFAULT_LETTER.audioTitle),
+        audioVolume: safeVol,
+        theme: validThemes.includes(normalizedTheme) ? normalizedTheme : DEFAULT_LETTER.theme,
+        motion: validMotions.includes(decoded.motion) ? decoded.motion : DEFAULT_LETTER.motion
+      };
+
+      return true;
+    }
+
+    /**
+     * استخراج الرمز المشفر من الرابط الحالي (#letter= أو ?letter=) وتطبيقه
+     */
+    function loadLetterFromCurrentUrl() {
+      try {
+        let token = '';
+        const rawHash = (window.location.hash || '').replace(/^#/, '');
+        if (rawHash) {
+          const hashParams = new URLSearchParams(rawHash);
+          token = hashParams.get('letter') || '';
+        }
+        if (!token && window.location.search) {
+          const searchParams = new URLSearchParams(window.location.search);
+          token = searchParams.get('letter') || '';
+        }
+        if (!token) return false;
+        const decoded = decodeLetterPayload(token);
+        if (!decoded) return false;
+        return applyDecodedLetterToState(decoded);
+      } catch (err) {
+        console.warn('تعذر قراءة بيانات الرسالة من الرابط:', err);
+        return false;
+      }
+    }
+
+    /**
+     * الانتقال من صفحة الرسالة إلى صفحة القصيدة مع استمرار الصوت المرافق
+     */
+    function openPoemStage() {
+      const letterStage = document.getElementById('letter-stage');
+      const poemStage = document.getElementById('poem-stage');
+      const isMotionNone =
+        document.body.getAttribute('data-motion') === 'none' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+      renderLetterDisplay();
+
+      if (letterStage) {
+        letterStage.classList.add('hidden');
+        letterStage.classList.remove('letter-reveal');
+      }
+      if (poemStage) {
+        poemStage.classList.remove('hidden');
+        poemStage.classList.remove('letter-reveal');
+        void poemStage.offsetWidth;
+        poemStage.classList.add('letter-reveal');
+      }
+      window.scrollTo({ top: 0, behavior: isMotionNone ? 'auto' : 'smooth' });
+    }
+
+    /**
+     * العودة من صفحة القصيدة إلى صفحة الرسالة
+     */
+    function backToLetterStage() {
+      const letterStage = document.getElementById('letter-stage');
+      const poemStage = document.getElementById('poem-stage');
+      const isMotionNone =
+        document.body.getAttribute('data-motion') === 'none' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+      if (poemStage) {
+        poemStage.classList.add('hidden');
+        poemStage.classList.remove('letter-reveal');
+      }
+      if (letterStage) {
+        letterStage.classList.remove('hidden');
+        letterStage.classList.remove('letter-reveal');
+        void letterStage.offsetWidth;
+        letterStage.classList.add('letter-reveal');
+      }
+      window.scrollTo({ top: 0, behavior: isMotionNone ? 'auto' : 'smooth' });
+    }
+
+    /**
+     * نسخ نص إلى الحافظة مع بديل احتياطي آمن
+     */
+    function copyTextToClipboard(text, successMessage, failMessage) {
+      const safeText = String(text || '');
+      if (!safeText) return;
+
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        navigator.clipboard.writeText(safeText)
+          .then(() => {
+            if (successMessage) showToast(successMessage);
+          })
+          .catch(() => {
+            fallbackCopyText(safeText, successMessage, failMessage);
+          });
+      } else {
+        fallbackCopyText(safeText, successMessage, failMessage);
+      }
+    }
+
+    function fallbackCopyText(text, successMessage, failMessage) {
+      try {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = text;
+        tempArea.setAttribute('readonly', '');
+        tempArea.style.position = 'fixed';
+        tempArea.style.opacity = '0';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        if (ok) {
+          if (successMessage) showToast(successMessage);
+        } else if (failMessage) {
+          showToast(failMessage);
+        }
+      } catch (err) {
+        if (failMessage) showToast(failMessage);
+      }
+    }
+
+    /**
+     * نسخ الرسالة المنسقة
+     */
+    function copyFormattedLetter() {
+      const safeRecipient = (appState.letter.recipient || '').trim() || DEFAULT_LETTER.recipient;
+      const safeSubject = (appState.letter.subject || '').trim() || DEFAULT_LETTER.subject;
+      const safeClosing = (appState.letter.closing || '').trim() || DEFAULT_LETTER.closing;
+      const safeSender = (appState.letter.sender || '').trim() || DEFAULT_LETTER.sender;
+      const bodyText = (appState.letter.paragraphs || []).join('\n\n');
+
+      const formatted = `✿ ${safeSubject} ✿\nإلى: ${safeRecipient}\n\n${bodyText}\n\n${safeClosing}\n${safeSender}`;
+      copyTextToClipboard(formatted, 'تم نسخ الرسالة المنسقة', 'تعذر النسخ تلقائياً');
+    }
+
+    /**
+     * نسخ أبيات القصيدة المنسقة
+     */
+    function copyFormattedPoem() {
+      const safeTitle = (appState.letter.poemTitle || '').trim() || DEFAULT_LETTER.poemTitle;
+      const safeText = (appState.letter.poemText || '').trim() || DEFAULT_LETTER.poemText;
+      const formatted = `❀ ${safeTitle} ❀\n\n${safeText}`;
+      copyTextToClipboard(
+        formatted,
+        'تم نسخ القصيدة',
+        'تعذر النسخ تلقائياً'
+      );
+    }
+
+    /**
+     * بناء رابط المشاركة الكامل مع رمز الرسالة المشفر
+     */
+    function buildShareableLetterUrl() {
+      const token = encodeLetterPayload(appState.letter);
+      const configuredBase = getConfiguredPublishedBaseUrl();
+      let baseUrl = configuredBase;
+
+      if (!baseUrl) {
+        try {
+          baseUrl = window.location.href.split('#')[0].split('?')[0];
+        } catch (err) {
+          baseUrl = '';
+        }
+      }
+
+      return token ? `${baseUrl}#letter=${token}` : baseUrl;
+    }
+
+    /**
+     * تحديث حقل عرض رابط المشاركة في الواجهة
+     */
+    function updateShareLinkField() {
+      const shareInput = document.getElementById('share-link-input');
+      if (!shareInput) return;
+      shareInput.value = buildShareableLetterUrl();
+    }
+
+    /**
+     * نسخ رابط المشاركة فقط من مربع المشاركة
+     */
+    function copyShareLinkOnly() {
+      const url = buildShareableLetterUrl();
+      updateShareLinkField();
+      const btnLabel = document.getElementById('copy-link-btn-label');
+      copyTextToClipboard(url, 'تم نسخ رابط الرسالة المباشر', 'تعذر نسخ الرابط تلقائياً');
+      if (btnLabel) {
+        btnLabel.textContent = 'تم النسخ ✓';
+        setTimeout(() => {
+          btnLabel.textContent = 'نسخ الرابط';
+        }, 2000);
+      }
+    }
+
+    /**
+     * مشاركة الرابط عبر نافذة المشاركة الأصلية أو نسخه للحافظة
+     */
+    function shareLetterLink() {
+      const url = buildShareableLetterUrl();
+      updateShareLinkField();
+
+      if (navigator.share && isCurrentPageOnPublicHttps()) {
+        navigator.share({
+          title: (appState.letter.subject || '').trim() || DEFAULT_LETTER.subject,
+          text: 'رسالة خاصة لكِ ✿',
+          url
+        }).catch(() => {
+          copyShareLinkOnly();
+        });
+      } else {
+        copyShareLinkOnly();
+      }
+    }
+
+    /**
+     * الانتقال من شاشة التنويه إلى ورقة الرسالة وتشغيل MP3 تلقائياً
+     */
+    function proceedToLetter() {
+      const prefaceStage = document.getElementById('preface-stage');
+      const letterStage = document.getElementById('letter-stage');
+      const isMotionNone =
+        document.body.getAttribute('data-motion') === 'none' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+      if (prefaceStage) {
+        prefaceStage.classList.add('hidden');
+        prefaceStage.classList.remove('letter-reveal');
+      }
+      if (letterStage) {
+        letterStage.classList.remove('hidden');
+        letterStage.classList.remove('letter-reveal');
+        void letterStage.offsetWidth;
+        letterStage.classList.add('letter-reveal');
+      }
+      applyRecipientModeVisibility();
+      startLetterAudioAutoplay();
+      window.scrollTo({ top: 0, behavior: isMotionNone ? 'auto' : 'smooth' });
+    }
+
+    /**
+     * فتح الظرف وإظهار شاشة التنويه (إن كانت مفعّلة) ثم ورقة الرسالة بسلاسة
+     */
+    function openEnvelope() {
+      const envelopeStage = document.getElementById('envelope-stage');
+      const envelopeBox = document.getElementById('envelope-box');
+      const prefaceStage = document.getElementById('preface-stage');
+      const letterStage = document.getElementById('letter-stage');
+      const recloseBtn = document.getElementById('reclose-envelope-btn');
+
+      appState.isEnvelopeOpen = true;
+      renderLetterDisplay();
+
+      if (envelopeBox) {
+        envelopeBox.classList.add('is-opening');
+      }
+
+      const isMotionNone =
+        document.body.getAttribute('data-motion') === 'none' ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+      const revealDelay = isMotionNone ? 0 : 380;
+      const showPreface = appState.letter.prefaceEnabled !== false;
+
+      setTimeout(() => {
+        if (envelopeStage) envelopeStage.classList.add('hidden');
+
+        if (showPreface && prefaceStage) {
+          if (letterStage) letterStage.classList.add('hidden');
+          prefaceStage.classList.remove('hidden');
+          prefaceStage.classList.remove('letter-reveal');
+          void prefaceStage.offsetWidth;
+          prefaceStage.classList.add('letter-reveal');
+        } else if (letterStage) {
+          if (prefaceStage) prefaceStage.classList.add('hidden');
+          letterStage.classList.remove('hidden');
+          letterStage.classList.remove('letter-reveal');
+          void letterStage.offsetWidth;
+          letterStage.classList.add('letter-reveal');
+          startLetterAudioAutoplay();
+        }
+
+        if (recloseBtn) {
+          recloseBtn.classList.remove('hidden');
+          recloseBtn.classList.add('inline-flex');
+        }
+        applyRecipientModeVisibility();
+        window.scrollTo({ top: 0, behavior: isMotionNone ? 'auto' : 'smooth' });
+      }, revealDelay);
+    }
+
+    /**
+     * إغلاق الظرف والعودة لواجهة الظرف المغلق وإيقاف الصوت
+     */
+    function closeEnvelope() {
+      const envelopeStage = document.getElementById('envelope-stage');
+      const envelopeBox = document.getElementById('envelope-box');
+      const prefaceStage = document.getElementById('preface-stage');
+      const letterStage = document.getElementById('letter-stage');
+      const poemStage = document.getElementById('poem-stage');
+      const recloseBtn = document.getElementById('reclose-envelope-btn');
+
+      appState.isEnvelopeOpen = false;
+      stopLetterAudio();
+      renderEnvelopePreview();
+
+      if (prefaceStage) {
+        prefaceStage.classList.add('hidden');
+        prefaceStage.classList.remove('letter-reveal');
+      }
+      if (letterStage) {
+        letterStage.classList.add('hidden');
+        letterStage.classList.remove('letter-reveal');
+      }
+      if (poemStage) {
+        poemStage.classList.add('hidden');
+        poemStage.classList.remove('letter-reveal');
+      }
+      if (envelopeStage) {
+        envelopeStage.classList.remove('hidden');
+      }
+      if (envelopeBox) {
+        envelopeBox.classList.remove('is-opening');
+      }
+      if (recloseBtn) {
+        recloseBtn.classList.add('hidden');
+        recloseBtn.classList.remove('inline-flex');
+      }
+      applyRecipientModeVisibility();
+    }
+
+    /**
+     * فتح الظرف عند الضغط على Enter أو Space من لوحة المفاتيح
+     */
+    function handleEnvelopeKey(event) {
+      if (!event) return;
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openEnvelope();
+      }
+    }
+
+    /**
+     * ضبط حالة وضع التعديل المباشر
+     */
+    function setEditMode(enabled) {
+      if (appState.isSharedRecipientView && enabled) return;
+
+      appState.isEditMode = Boolean(enabled);
+      document.body.classList.toggle('inline-edit-active', appState.isEditMode);
+
+      const banner = document.getElementById('inline-edit-banner');
+      if (banner) {
+        banner.classList.toggle('hidden', !appState.isEditMode || appState.isSharedRecipientView);
+      }
+
+      const modeBtn = document.getElementById('toggle-mode-btn');
+      const modeText = document.getElementById('toggle-mode-text');
+      const modeLabel = document.getElementById('mode-indicator-label');
+
+      if (modeBtn) {
+        modeBtn.setAttribute('aria-pressed', String(appState.isEditMode));
+      }
+      if (modeText) {
+        modeText.textContent = appState.isEditMode ? 'إنهاء التعديل' : 'تعديل فوري';
+      }
+      if (modeLabel) {
+        modeLabel.textContent = appState.isSharedRecipientView
+          ? 'رسالة خاصة'
+          : (appState.isEditMode ? 'وضع التعديل المباشر' : 'وضع المعاينة');
+      }
+    }
+
+    /**
+     * تبديل وضع التعديل المباشر
+     */
+    function toggleEditMode() {
+      if (appState.isSharedRecipientView) return;
+      if (!appState.isEnvelopeOpen) {
+        openEnvelope();
+      }
+      setEditMode(!appState.isEditMode);
+      showToast(appState.isEditMode ? 'تم تفعيل التعديل المباشر على الرسالة' : 'تمت العودة لوضع المعاينة');
+    }
+
+    /**
+     * فتح لوحة التخصيص الجانبية
+     */
+    function openEditorDrawer() {
+      if (appState.isSharedRecipientView) return;
+      renderEditorForm();
+      const backdrop = document.getElementById('editor-drawer-backdrop');
+      const drawer = document.getElementById('editor-drawer');
+      if (backdrop) backdrop.classList.remove('hidden');
+      if (drawer) {
+        drawer.classList.remove('hidden');
+        drawer.classList.add('flex');
+      }
+    }
+
+    /**
+     * إغلاق لوحة التخصيص الجانبية
+     */
+    function closeEditorDrawer() {
+      const backdrop = document.getElementById('editor-drawer-backdrop');
+      const drawer = document.getElementById('editor-drawer');
+      if (backdrop) backdrop.classList.add('hidden');
+      if (drawer) {
+        drawer.classList.add('hidden');
+        drawer.classList.remove('flex');
+      }
+    }
+
+    /**
+     * مزامنة حقل نصي من لوحة التخصيص فوراً
+     */
+    function syncFieldFromDrawer(fieldName, value) {
+      if (appState.isSharedRecipientView) return;
+      if (!['recipient', 'subject', 'closing', 'sender', 'poemButtonLabel', 'poemTitle', 'poemText', 'prefaceTitle', 'prefaceSubtitle', 'audioTitle'].includes(fieldName)) return;
+      appState.letter[fieldName] = String(value ?? '');
+      renderEnvelopePreview();
+      renderLetterDisplay();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * تفعيل أو تعطيل صفحة القصيدة
+     */
+    function togglePoemEnabled(enabled) {
+      if (appState.isSharedRecipientView) return;
+      appState.letter.poemEnabled = Boolean(enabled);
+      renderEditorForm();
+      renderLetterDisplay();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * تفعيل أو تعطيل شاشة التنويه قبل الرسالة
+     */
+    function togglePrefaceEnabled(enabled) {
+      if (appState.isSharedRecipientView) return;
+      appState.letter.prefaceEnabled = Boolean(enabled);
+      renderEditorForm();
+      renderLetterDisplay();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * تعديل مباشر عند النقر على حقل ثابت داخل الرسالة (recipient, subject, closing, sender)
+     */
+    function handleDirectFieldClick(fieldName, element) {
+      if (appState.isSharedRecipientView || !element) return;
+      if (!appState.isEditMode) {
+        setEditMode(true);
+      }
+
+      if (element.querySelector('input')) return;
+
+      const currentVal = String(appState.letter[fieldName] ?? '');
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.value = currentVal;
+      input.className = 'w-full min-w-[200px] px-3 py-1.5 rounded-xl themed-card border text-sm sm:text-base font-sans focus:outline-none';
+      input.style.borderColor = 'var(--accent-primary)';
+
+      const commit = () => {
+        const nextVal = input.value;
+        appState.letter[fieldName] = nextVal.trim() ? nextVal : DEFAULT_LETTER[fieldName];
+        renderAll();
+      };
+
+      input.addEventListener('blur', commit);
+      input.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          input.blur();
+        } else if (e.key === 'Escape') {
+          e.preventDefault();
+          renderLetterDisplay();
+        }
+      });
+
+      element.innerHTML = '';
+      element.appendChild(input);
+      input.focus();
+      input.select();
+    }
+
+    /**
+     * تعديل مباشر عند النقر على فقرة داخل الرسالة
+     */
+    function handleDirectParagraphClick(index, element) {
+      if (appState.isSharedRecipientView || !element) return;
+      if (!appState.isEditMode) {
+        setEditMode(true);
+      }
+
+      if (element.querySelector('textarea')) return;
+
+      const currentVal = String(appState.letter.paragraphs[index] ?? '');
+      const textarea = document.createElement('textarea');
+      textarea.rows = Math.max(3, Math.ceil(currentVal.length / 55));
+      textarea.value = currentVal;
+      textarea.className = 'w-full px-3.5 py-2.5 rounded-2xl themed-card border text-base leading-relaxed font-sans focus:outline-none';
+      textarea.style.borderColor = 'var(--accent-primary)';
+
+      const commit = () => {
+        const nextVal = textarea.value;
+        if (nextVal.trim()) {
+          appState.letter.paragraphs[index] = nextVal;
+        } else if (appState.letter.paragraphs.length > 1) {
+          appState.letter.paragraphs.splice(index, 1);
+        } else {
+          appState.letter.paragraphs[index] = DEFAULT_LETTER.paragraphs[0];
+        }
+        renderAll();
+      };
+
+      textarea.addEventListener('blur', commit);
+      textarea.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          renderLetterDisplay();
+        }
+      });
+
+      element.innerHTML = '';
+      element.appendChild(textarea);
+      textarea.focus();
+    }
+
+    /**
+     * إضافة فقرة جديدة وتحديث الواجهة
+     */
+    function addParagraph(initialText = '') {
+      if (appState.isSharedRecipientView) return;
+      const textToAdd = initialText || 'أكتب هنا سطراً جديداً من القلب...';
+      appState.letter.paragraphs.push(textToAdd);
+      appState.activeParagraphIndex = appState.letter.paragraphs.length - 1;
+      renderAll();
+      showToast('تمت إضافة فقرة جديدة');
+      return appState.activeParagraphIndex;
+    }
+
+    /**
+     * إضافة فقرة جديدة والانتقال لتعديلها فوراً
+     */
+    function addParagraphAndFocus() {
+      if (appState.isSharedRecipientView) return;
+      if (!appState.isEnvelopeOpen) {
+        openEnvelope();
+      }
+      setEditMode(true);
+      const newIndex = addParagraph('');
+      setTimeout(() => {
+        const bodyEl = document.getElementById('display-body');
+        const targetParagraph = bodyEl && bodyEl.children[newIndex];
+        if (targetParagraph) {
+          handleDirectParagraphClick(newIndex, targetParagraph);
+        }
+      }, 60);
+    }
+
+    /**
+     * حذف فقرة محددة من لوحة التخصيص
+     */
+    function removeParagraph(index) {
+      if (appState.isSharedRecipientView) return;
+      if (!Array.isArray(appState.letter.paragraphs) || appState.letter.paragraphs.length <= 1) {
+        showToast('يجب أن تحتوي الرسالة على فقرة واحدة على الأقل');
+        return;
+      }
+      appState.letter.paragraphs.splice(index, 1);
+      appState.activeParagraphIndex = Math.max(0, Math.min(appState.activeParagraphIndex, appState.letter.paragraphs.length - 1));
+      renderAll();
+      showToast('تم حذف الفقرة');
+    }
+
+    /**
+     * تعديل نص فقرة معينة من لوحة التخصيص
+     */
+    function updateParagraphFromDrawer(index, value) {
+      if (appState.isSharedRecipientView) return;
+      if (!Array.isArray(appState.letter.paragraphs) || index < 0 || index >= appState.letter.paragraphs.length) return;
+      appState.activeParagraphIndex = index;
+      appState.letter.paragraphs[index] = String(value ?? '');
+      renderLetterDisplay();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * إدراج رمز زخرفي خفيف في نهاية الفقرة النشطة
+     */
+    function insertSymbolIntoActiveParagraph(symbol) {
+      if (appState.isSharedRecipientView) return;
+      if (!Array.isArray(appState.letter.paragraphs) || appState.letter.paragraphs.length === 0) {
+        appState.letter.paragraphs = [...DEFAULT_LETTER.paragraphs];
+      }
+      const idx = Math.max(0, Math.min(appState.activeParagraphIndex, appState.letter.paragraphs.length - 1));
+      appState.letter.paragraphs[idx] = `${appState.letter.paragraphs[idx] || ''}${symbol}`;
+      renderAll();
+      showToast('تم إدراج الرمز');
+    }
+
+    /**
+     * اختيار الثيم اللوني الهادئ
+     */
+    function selectTheme(themeName) {
+      if (appState.isSharedRecipientView) return;
+      const validThemes = ['midnight-rose', 'rose-blush', 'petal-silk', 'cream-gold'];
+      if (!validThemes.includes(themeName)) return;
+      appState.letter.theme = themeName;
+      applyThemeAndMotion();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * اختيار مستوى الحركة الناعمة
+     */
+    function selectMotion(motionName) {
+      if (appState.isSharedRecipientView) return;
+      const validMotions = ['gentle', 'calm', 'none'];
+      if (!validMotions.includes(motionName)) return;
+      appState.letter.motion = motionName;
+      applyThemeAndMotion();
+      initAmbientPetals();
+      updateShareLinkField();
+      saveDraftToStorage();
+    }
+
+    /**
+     * تحديث حالة أزرار اختيار الثيم ومستوى الحركة
+     */
+    function updateChoiceButtonsUI() {
+      document.querySelectorAll('.theme-choice-btn').forEach((btn) => {
+        const opt = btn.getAttribute('data-theme-option');
+        btn.classList.toggle('choice-selected', opt === appState.letter.theme);
+      });
+
+      document.querySelectorAll('.motion-choice-btn').forEach((btn) => {
+        const opt = btn.getAttribute('data-motion-option');
+        btn.classList.toggle('choice-selected', opt === appState.letter.motion);
+      });
+    }
+
+    /**
+     * رسم حقول لوحة التخصيص ومزامنتها مع حالة الرسالة
+     */
+    function renderEditorForm() {
+      if (appState.isSharedRecipientView) return;
+
+      const recipientInput = document.getElementById('input-recipient');
+      const subjectInput = document.getElementById('input-subject');
+      const closingInput = document.getElementById('input-closing');
+      const senderInput = document.getElementById('input-sender');
+      const poemEnabledInput = document.getElementById('input-poem-enabled');
+      const poemEnabledLabel = document.getElementById('poem-enabled-label');
+      const poemFieldsGroup = document.getElementById('poem-fields-group');
+      const poemBtnLabelInput = document.getElementById('input-poem-btn-label');
+      const poemTitleInput = document.getElementById('input-poem-title');
+      const poemTextInput = document.getElementById('input-poem-text');
+      const prefaceEnabledInput = document.getElementById('input-preface-enabled');
+      const prefaceEnabledLabel = document.getElementById('preface-enabled-label');
+      const prefaceFieldsGroup = document.getElementById('preface-fields-group');
+      const prefaceTitleInput = document.getElementById('input-preface-title');
+      const prefaceSubtitleInput = document.getElementById('input-preface-subtitle');
+      const audioTitleInput = document.getElementById('input-audio-title');
+      const audioUrlInput = document.getElementById('input-audio-url');
+      const audioVolumeInput = document.getElementById('input-audio-volume');
+      const audioVolumeLabel = document.getElementById('input-audio-volume-label');
+      const listEl = document.getElementById('paragraphs-editor-list');
+
+      if (recipientInput && document.activeElement !== recipientInput) {
+        recipientInput.value = appState.letter.recipient || '';
+      }
+      if (subjectInput && document.activeElement !== subjectInput) {
+        subjectInput.value = appState.letter.subject || '';
+      }
+      if (closingInput && document.activeElement !== closingInput) {
+        closingInput.value = appState.letter.closing || '';
+      }
+      if (senderInput && document.activeElement !== senderInput) {
+        senderInput.value = appState.letter.sender || '';
+      }
+      const isPoemOn = appState.letter.poemEnabled !== false;
+      if (poemEnabledInput) {
+        poemEnabledInput.checked = isPoemOn;
+      }
+      if (poemEnabledLabel) {
+        poemEnabledLabel.textContent = isPoemOn ? 'مفعّلة' : 'موقوفة';
+      }
+      if (poemFieldsGroup) {
+        poemFieldsGroup.classList.toggle('opacity-50', !isPoemOn);
+      }
+      if (poemBtnLabelInput && document.activeElement !== poemBtnLabelInput) {
+        poemBtnLabelInput.value = appState.letter.poemButtonLabel || '';
+      }
+      if (poemTitleInput && document.activeElement !== poemTitleInput) {
+        poemTitleInput.value = appState.letter.poemTitle || '';
+      }
+      if (poemTextInput && document.activeElement !== poemTextInput) {
+        poemTextInput.value = appState.letter.poemText || '';
+      }
+      const isPrefaceOn = appState.letter.prefaceEnabled !== false;
+      if (prefaceEnabledInput) {
+        prefaceEnabledInput.checked = isPrefaceOn;
+      }
+      if (prefaceEnabledLabel) {
+        prefaceEnabledLabel.textContent = isPrefaceOn ? 'مفعّلة' : 'موقوفة';
+      }
+      if (prefaceFieldsGroup) {
+        prefaceFieldsGroup.classList.toggle('opacity-50', !isPrefaceOn);
+      }
+      if (prefaceTitleInput && document.activeElement !== prefaceTitleInput) {
+        prefaceTitleInput.value = appState.letter.prefaceTitle || '';
+      }
+      if (prefaceSubtitleInput && document.activeElement !== prefaceSubtitleInput) {
+        prefaceSubtitleInput.value = appState.letter.prefaceSubtitle || '';
+      }
+      if (audioTitleInput && document.activeElement !== audioTitleInput) {
+        audioTitleInput.value = appState.letter.audioTitle || '';
+      }
+      if (audioUrlInput && document.activeElement !== audioUrlInput) {
+        audioUrlInput.value = appState.letter.audioUrl || '';
+      }
+      const volPercent = Math.round(getConfiguredAudioVolume() * 100);
+      if (audioVolumeInput && document.activeElement !== audioVolumeInput) {
+        audioVolumeInput.value = String(volPercent);
+      }
+      if (audioVolumeLabel) {
+        audioVolumeLabel.textContent = `${volPercent}%`;
+      }
+
+      if (listEl) {
+        listEl.innerHTML = '';
+        const paragraphs = Array.isArray(appState.letter.paragraphs) && appState.letter.paragraphs.length > 0
+          ? appState.letter.paragraphs
+          : [...DEFAULT_LETTER.paragraphs];
+
+        paragraphs.forEach((pText, idx) => {
+          const card = document.createElement('div');
+          card.className = 'themed-surface border rounded-2xl p-3 space-y-2';
+
+          const headerRow = document.createElement('div');
+          headerRow.className = 'flex items-center justify-between gap-2 text-xs themed-subtle';
+
+          const label = document.createElement('span');
+          label.textContent = `فقرة ${idx + 1}`;
+          if (idx === appState.activeParagraphIndex) {
+            label.className = 'font-bold themed-accent';
+          }
+
+          const deleteBtn = document.createElement('button');
+          deleteBtn.type = 'button';
+          deleteBtn.className = 'text-xs themed-rose hover:underline cursor-pointer';
+          deleteBtn.textContent = 'حذف';
+          deleteBtn.onclick = () => removeParagraph(idx);
+
+          headerRow.appendChild(label);
+          if (paragraphs.length > 1) {
+            headerRow.appendChild(deleteBtn);
+          }
+
+          const textarea = document.createElement('textarea');
+          textarea.rows = 3;
+          textarea.value = pText;
+          textarea.className = 'w-full px-3 py-2 rounded-xl themed-card border text-xs sm:text-sm leading-relaxed focus:outline-none';
+          textarea.style.borderColor = 'var(--border-soft)';
+          textarea.onfocus = () => {
+            appState.activeParagraphIndex = idx;
+          };
+          textarea.oninput = (e) => {
+            updateParagraphFromDrawer(idx, e.target.value);
+          };
+
+          card.appendChild(headerRow);
+          card.appendChild(textarea);
+          listEl.appendChild(card);
+        });
+      }
+
+      updateChoiceButtonsUI();
+    }
+
+    /**
+     * استعادة الرسالة الافتراضية ومسح المسودة المحلية
+     */
+    function resetDefaultLetter() {
+      if (appState.isSharedRecipientView) return;
+      if (appState.localAudioObjectUrl) {
+        URL.revokeObjectURL(appState.localAudioObjectUrl);
+        appState.localAudioObjectUrl = '';
+      }
+      stopLetterAudio();
+      appState.letter = createDefaultLetter();
+      appState.activeParagraphIndex = 0;
+      try {
+        if (window.localStorage) {
+          window.localStorage.removeItem(DRAFT_STORAGE_KEY);
+        }
+      } catch (err) {
+        console.warn('تعذر مسح المسودة المحلية:', err);
+      }
+      renderAll();
+      initAmbientPetals();
+      showToast('تمت استعادة النص الافتراضي');
+    }
+
+    /**
+     * يتحقق مما إذا كانت الصفحة الحالية تعمل فعلياً عبر بروتوكول HTTPS عام
+     */
+    function isCurrentPageOnPublicHttps() {
+      try {
+        const loc = window.location;
+        if (!loc) return false;
+        const host = String(loc.hostname || '').toLowerCase();
+        const isLocalHost = host === 'localhost' || host === '127.0.0.1' || host === '0.0.0.0';
+        return loc.protocol === 'https:' && Boolean(host) && !isLocalHost;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    /**
+     * تنظيف وتوحيد رابط النشر المرجعي الذي يدخله المستخدم
+     */
+    function sanitizePublishedBaseUrl(rawUrl) {
+      try {
+        const trimmed = String(rawUrl || '').trim();
+        if (!trimmed) return '';
+        const withoutHash = trimmed.split('#')[0].split('?')[0].trim();
+        if (!withoutHash) return '';
+        const parsed = new URL(withoutHash);
+        if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') {
+          return '';
+        }
+        return `${parsed.origin}${parsed.pathname}`;
+      } catch (err) {
+        return '';
+      }
+    }
+
+    /**
+     * قراءة رابط النشر المرجعي المحفوظ أو المدخل في الحقل
+     */
+    function getConfiguredPublishedBaseUrl() {
+      try {
+        const input = document.getElementById('published-base-url-input');
+        const rawFromInput = input ? input.value : '';
+        const sanitizedInput = sanitizePublishedBaseUrl(rawFromInput);
+        if (sanitizedInput) return sanitizedInput;
+
+        if (window.localStorage) {
+          const saved = window.localStorage.getItem(PUBLISHED_BASE_URL_KEY);
+          const sanitizedSaved = sanitizePublishedBaseUrl(saved);
+          if (sanitizedSaved) return sanitizedSaved;
+        }
+      } catch (err) {
+        console.warn('تعذر قراءة رابط النشر المرجعي:', err);
+      }
+      return '';
+    }
+
+    /**
+     * تحديث شارة حالة الرابط (هل يعمل عبر HTTPS عام أم يعتمد على المسار الحالي فقط)
+     */
+    function updateHttpsStatusIndicator() {
+      const badgeEl = document.getElementById('https-status-badge');
+      const textEl = document.getElementById('https-status-text');
+      if (!badgeEl || !textEl) return;
+
+      const onPublicHttps = isCurrentPageOnPublicHttps();
+      const configuredHttps = Boolean(getConfiguredPublishedBaseUrl());
+
+      if (onPublicHttps) {
+        badgeEl.className = 'text-xs font-medium flex items-center gap-1.5 themed-accent';
+        textEl.textContent = 'هذه الصفحة منشورة عبر HTTPS؛ الرابط الناتج جاهز للفتح على جهازها مباشرة.';
+      } else if (configuredHttps) {
+        badgeEl.className = 'text-xs font-medium flex items-center gap-1.5 themed-accent';
+        textEl.textContent = 'تم ضبط رابط النشر HTTPS؛ سيتم توليد رابط المشاركة بناءً على صفحتك المنشورة.';
+      } else {
+        badgeEl.className = 'text-xs font-medium flex items-center gap-1.5 themed-rose';
+        textEl.textContent = 'الصفحة الحالية غير منشورة على رابط HTTPS عام؛ الرابط يعمل حالياً على نفس المصدر/الملف الحالي فقط.';
+      }
+    }
+
+    /**
+     * معالجة إدخال رابط النشر المرجعي وتحديث الرابط وحفظه
+     */
+    function handlePublishedBaseUrlInput(rawValue) {
+      if (appState.isSharedRecipientView) return;
+      try {
+        const cleaned = sanitizePublishedBaseUrl(rawValue);
+        if (window.localStorage) {
+          if (cleaned) {
+            window.localStorage.setItem(PUBLISHED_BASE_URL_KEY, cleaned);
+          } else if (!String(rawValue || '').trim()) {
+            window.localStorage.removeItem(PUBLISHED_BASE_URL_KEY);
+          }
+        }
+      } catch (err) {
+        console.warn('تعذر حفظ رابط النشر المرجعي:', err);
+      }
+      updateHttpsStatusIndicator();
+      updateShareLinkField();
+    }
+
+    /**
+     * تنزيل نسخة مستقلة من ملف index.html لرفعها على استضافة مجانية
+     */
+    function downloadStandaloneHtmlFile() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'index.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('تم تنزيل ملف index.html');
+      } catch (err) {
+        console.warn('تعذر تنزيل الملف:', err);
+        showToast('تعذر تنزيل الملف تلقائياً');
+      }
+    }
+
+    /**
+     * حفظ المسودة محلياً بأمان (للمحرّر فقط)
+     */
+    function saveDraftToStorage() {
+      if (appState.isSharedRecipientView) return;
+      try {
+        if (window.localStorage) {
+          window.localStorage.setItem(DRAFT_STORAGE_KEY, JSON.stringify(appState.letter));
+        }
+      } catch (err) {
+        console.warn('تعذر حفظ المسودة محلياً:', err);
+      }
+    }
+
+    /**
+     * تحميل المسودة المحفوظة محلياً بأمان
+     */
+    function loadDraftFromStorage() {
+      try {
+        if (!window.localStorage) return false;
+        const raw = window.localStorage.getItem(DRAFT_STORAGE_KEY);
+        if (!raw) return false;
+        const parsed = JSON.parse(raw);
+        return applyDecodedLetterToState(parsed);
+      } catch (err) {
+        console.warn('تعذر قراءة المسودة المحفوظة محلياً:', err);
+        return false;
+      }
+    }
+
+    /**
+     * يحدد ما إذا كان الرابط الحالي رابط رسالة مشتركة يحتوي على بيانات (#letter= أو ?letter=)
+     */
+    function hasSharedLetterParam() {
+      try {
+        const hash = window.location.hash || '';
+        const search = window.location.search || '';
+        const hasHashLetter = /(?:^|[&#])letter=[^&]+/.test(hash);
+        const hasSearchLetter = /(?:^|[?&])letter=[^&]+/.test(search);
+        return hasHashLetter || hasSearchLetter;
+      } catch (err) {
+        return false;
+      }
+    }
+
+    /**
+     * يطبّق وضع العرض النظيف للمستلم عند فتح رابط مشاركة،
+     * مع إخفاء جميع أدوات التعديل والتخصيص وبناء الروابط.
+     */
+    function applyRecipientModeVisibility() {
+      const isRecipient = Boolean(appState.isSharedRecipientView);
+      document.body.classList.toggle('recipient-view', isRecipient);
+
+      if (isRecipient) {
+        setEditMode(false);
+        closeEditorDrawer();
+      }
+
+      document.querySelectorAll('.studio-only').forEach((el) => {
+        el.classList.toggle('hidden', isRecipient);
+      });
+
+      const sharePanel = document.getElementById('share-link-panel');
+      if (sharePanel) {
+        sharePanel.classList.toggle('hidden', isRecipient);
+      }
+
+      const modeLabel = document.getElementById('mode-indicator-label');
+      if (modeLabel) {
+        modeLabel.textContent = isRecipient ? 'رسالة خاصة' : (appState.isEditMode ? 'وضع التعديل المباشر' : 'وضع المعاينة');
+      }
+
+      const topHeader = document.getElementById('top-studio-header');
+      if (topHeader) {
+        const recloseBtn = document.getElementById('reclose-envelope-btn');
+        const hasVisibleReclose = recloseBtn && !recloseBtn.classList.contains('hidden');
+        topHeader.classList.toggle('hidden', isRecipient && !hasVisibleReclose);
+        topHeader.classList.toggle('justify-end', isRecipient);
+        topHeader.classList.toggle('justify-between', !isRecipient);
+      }
+    }
+
+    /**
+     * تطبيق الثيم ومستوى الحركة الحاليين على الصفحة
+     */
+    function applyThemeAndMotion() {
+      const validThemes = ['midnight-rose', 'rose-blush', 'petal-silk', 'cream-gold'];
+      const validMotions = ['gentle', 'calm', 'none'];
+
+      const theme = validThemes.includes(appState.letter.theme) ? appState.letter.theme : DEFAULT_LETTER.theme;
+      const motion = validMotions.includes(appState.letter.motion) ? appState.letter.motion : DEFAULT_LETTER.motion;
+
+      appState.letter.theme = theme;
+      appState.letter.motion = motion;
+
+      document.body.setAttribute('data-theme', theme);
+      document.body.setAttribute('data-motion', motion);
+      updateChoiceButtonsUI();
+    }
+
+    /**
+     * تحديث نصوص الظرف المغلق
+     */
+    function renderEnvelopePreview() {
+      const safeRecipient = (appState.letter.recipient || '').trim() || DEFAULT_LETTER.recipient;
+      const safeSubject = (appState.letter.subject || '').trim() || DEFAULT_LETTER.subject;
+
+      const envSubject = document.getElementById('envelope-preview-subject');
+      const envRecipient = document.getElementById('envelope-recipient-label');
+
+      if (envSubject) envSubject.textContent = safeSubject;
+      if (envRecipient) envRecipient.textContent = safeRecipient;
+    }
+
+    /**
+     * رسم محتوى شاشة التنويه والرسالة والقصيدة بالكامل
+     */
+    function renderLetterDisplay() {
+      const safeRecipient = (appState.letter.recipient || '').trim() || DEFAULT_LETTER.recipient;
+      const safeSubject = (appState.letter.subject || '').trim() || DEFAULT_LETTER.subject;
+      const safeClosing = (appState.letter.closing || '').trim() || DEFAULT_LETTER.closing;
+      const safeSender = (appState.letter.sender || '').trim() || DEFAULT_LETTER.sender;
+      const safePrefaceTitle = (appState.letter.prefaceTitle || '').trim() || DEFAULT_LETTER.prefaceTitle;
+      const safePrefaceSubtitle = (appState.letter.prefaceSubtitle || '').trim() || DEFAULT_LETTER.prefaceSubtitle;
+      const safePoemBtnLabel = (appState.letter.poemButtonLabel || '').trim() || DEFAULT_LETTER.poemButtonLabel;
+      const safePoemTitle = (appState.letter.poemTitle || '').trim() || DEFAULT_LETTER.poemTitle;
+      const safePoemText = (appState.letter.poemText || '').trim() || DEFAULT_LETTER.poemText;
+
+      const prefaceTitleEl = document.getElementById('display-preface-title');
+      const prefaceSubtitleEl = document.getElementById('display-preface-subtitle');
+      if (prefaceTitleEl) prefaceTitleEl.textContent = safePrefaceTitle;
+      if (prefaceSubtitleEl) prefaceSubtitleEl.textContent = safePrefaceSubtitle;
+
+      const recipientLineEl = document.getElementById('display-recipient-line');
+      const subjectEl = document.getElementById('display-subject');
+      const closingEl = document.getElementById('display-closing');
+      const senderEl = document.getElementById('display-sender');
+
+      if (recipientLineEl && !recipientLineEl.querySelector('input')) {
+        recipientLineEl.textContent = `إلى: ${safeRecipient}`;
+      }
+      if (subjectEl && !subjectEl.querySelector('input')) {
+        subjectEl.textContent = safeSubject;
+      }
+      if (closingEl && !closingEl.querySelector('input')) {
+        closingEl.textContent = safeClosing;
+      }
+      if (senderEl && !senderEl.querySelector('input')) {
+        senderEl.textContent = safeSender;
+      }
+
+      const bodyEl = document.getElementById('display-body');
+      if (bodyEl && !bodyEl.querySelector('textarea')) {
+        bodyEl.innerHTML = '';
+        const paragraphs = Array.isArray(appState.letter.paragraphs) && appState.letter.paragraphs.length > 0
+          ? appState.letter.paragraphs
+          : [...DEFAULT_LETTER.paragraphs];
+
+        paragraphs.forEach((pText, idx) => {
+          const pEl = document.createElement('p');
+          pEl.className = 'editable-target whitespace-pre-line px-2 py-1';
+          pEl.title = 'انقر لتعديل هذه الفقرة';
+          pEl.textContent = pText;
+          pEl.onclick = () => handleDirectParagraphClick(idx, pEl);
+          bodyEl.appendChild(pEl);
+        });
+      }
+
+      const goToPoemBtn = document.getElementById('go-to-poem-btn');
+      const goToPoemBtnText = document.getElementById('go-to-poem-btn-text');
+      const poemTitleEl = document.getElementById('display-poem-title');
+      const poemVersesEl = document.getElementById('display-poem-verses');
+
+      if (goToPoemBtn) {
+        goToPoemBtn.classList.toggle('hidden', appState.letter.poemEnabled === false);
+        goToPoemBtn.classList.toggle('inline-flex', appState.letter.poemEnabled !== false);
+      }
+      if (goToPoemBtnText) {
+        goToPoemBtnText.textContent = safePoemBtnLabel;
+      }
+      if (poemTitleEl) {
+        poemTitleEl.textContent = safePoemTitle;
+      }
+      if (poemVersesEl) {
+        poemVersesEl.innerHTML = '';
+        const verses = safePoemText.split('\n');
+        verses.forEach((line) => {
+          const vEl = document.createElement('p');
+          vEl.className = 'whitespace-pre-line';
+          vEl.textContent = line.trim() || '\u00A0';
+          poemVersesEl.appendChild(vEl);
+        });
+      }
+
+      syncAudioElementSource();
+    }
+
+    /**
+     * تحديث شامل للواجهة وحفظ المسودة
+     */
+    function renderAll() {
+      applyThemeAndMotion();
+      renderEnvelopePreview();
+      renderLetterDisplay();
+      if (!appState.isSharedRecipientView) {
+        renderEditorForm();
+        updateHttpsStatusIndicator();
+        updateShareLinkField();
+        saveDraftToStorage();
+      }
+      applyRecipientModeVisibility();
+    }
+
+    /**
+     * تهيئة العناصر المحيطية الهادئة بحيث تطير حروف d و m بنعومة فوق الرسالة وحولها
+     */
+    function initAmbientPetals() {
+      try {
+        const layer = document.getElementById('ambient-layer');
+        if (!layer) return;
+
+        layer.innerHTML = '';
+
+        const motionAttr = document.body.getAttribute('data-motion') || 'gentle';
+        if (motionAttr === 'none') return;
+
+        const count = window.innerWidth < 640 ? 12 : 20;
+        const symbols = ['d', 'm', '✿', 'd', 'm', '♡', 'd', 'm', '❀', '✧'];
+
+        for (let i = 0; i < count; i++) {
+          const el = document.createElement('span');
+          const symbol = symbols[i % symbols.length];
+          const isInitialLetter = symbol === 'd' || symbol === 'm';
+
+          el.className = isInitialLetter
+            ? 'ambient-petal select-none font-serif-display italic font-bold tracking-wider'
+            : 'ambient-petal select-none font-serif-display';
+          el.textContent = symbol;
+
+          // توزيع بعض الحروف عبر المنتصف لتمر فوق الرسالة وأخرى على الأطراف
+          const leftPercent = isInitialLetter
+            ? Math.round(14 + ((i * 19) % 74))
+            : Math.round(((i + 0.5) / count) * 100);
+          const fontSize = isInitialLetter ? 17 + (i % 3) * 4 : 13 + (i % 3) * 3;
+          const duration = 17 + (i % 5) * 3;
+          const delay = -((i * 2.1) % duration);
+
+          el.style.left = `${leftPercent}%`;
+          el.style.fontSize = `${fontSize}px`;
+          el.style.color = i % 2 === 0 ? 'var(--accent-primary)' : 'var(--accent-secondary)';
+          el.style.animationDuration = `${duration}s`;
+          el.style.animationDelay = `${delay}s`;
+
+          layer.appendChild(el);
+        }
+      } catch (err) {
+        console.warn('تعذر تهيئة العناصر المحيطية:', err);
+      }
+    }
+
+    /**
+     * عرض إشعار عائم مختصر دون تعطيل الواجهة
+     */
+    function showToast(message) {
+      try {
+        const toast = document.getElementById('toast-notification');
+        if (!toast || !message) return;
+
+        toast.textContent = message;
+        toast.classList.remove('hidden');
+        toast.classList.remove('toast-active');
+        void toast.offsetWidth;
+        toast.classList.add('toast-active');
+
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('toast-active');
+        }, 2500);
+      } catch (err) {
+        console.warn('تعذر عرض الإشعار:', err);
+      }
+    }
+
+    // تهيئة الصفحة عند التحميل وتحميل الرسالة إن وُجدت في الرابط
+    window.addEventListener('DOMContentLoaded', () => {
+      bindAudioElementListeners();
+      initAmbientPetals();
+
+      const sharedParamPresent = hasSharedLetterParam();
+      const loadedFromLink = loadLetterFromCurrentUrl();
+      appState.isSharedRecipientView = Boolean(loadedFromLink || sharedParamPresent);
+
+      if (!loadedFromLink) {
+        loadDraftFromStorage();
+      }
+
+      if (!appState.isSharedRecipientView) {
+        try {
+          const savedBaseUrl = window.localStorage && window.localStorage.getItem(PUBLISHED_BASE_URL_KEY);
+          const baseInput = document.getElementById('published-base-url-input');
+          if (baseInput && savedBaseUrl) {
+            baseInput.value = savedBaseUrl;
+          }
+        } catch (err) {
+          console.warn('تعذر استعادة عنوان النشر المحفوظ:', err);
+        }
+      }
+
+      renderAll();
+    });
+
+    window.addEventListener('hashchange', () => {
+      const sharedParamPresent = hasSharedLetterParam();
+      const loaded = loadLetterFromCurrentUrl();
+      appState.isSharedRecipientView = Boolean(loaded || sharedParamPresent);
+      if (loaded) {
+        closeEnvelope();
+        renderAll();
+        showToast('تم تحديث الرسالة من الرابط المشترك');
+      } else {
+        applyRecipientModeVisibility();
+      }
+    });
+  </script>
+</body>
+</html>
